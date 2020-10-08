@@ -1,5 +1,3 @@
-# Spawn functions
-
 All functions are described in the `Spawn` class in the file *lib/spawn.js*.
 
 ### item - Создать предмет (выброшенный на землю)
