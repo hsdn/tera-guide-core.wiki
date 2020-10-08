@@ -1,4 +1,4 @@
-### Built-in commands
+## Built-in commands
 Toolbox(/8) | Command description
 --- | ---
 **guide** | Module on/off
@@ -14,7 +14,7 @@ Toolbox(/8) | Command description
 **guide&nbsp;spawnObject&nbsp;`id`**<br>(default: on for all) | Spawn marker objects for specified by `id` dungeon on/off
 **guide&nbsp;help** | List of supported commands
 
-### Notices settings
+## Notices settings
 
 * On screen (on bottom side) and chat notices, if **lNotice** parameter is *on*.   
   ![](https://i.imgur.com/BPlK58M.png)
@@ -29,7 +29,7 @@ Toolbox(/8) | Command description
 
 * To disable or enable TTS notifications, use the **guide voice** command.   
 
-### Module GUI
+## Module GUI
 
 * When you enter the **guide gui** command, the module GUI is displayed, allowing you to change basic settings.   
   ![](https://i.imgur.com/7zAeYhi.png)
