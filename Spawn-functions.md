@@ -87,7 +87,9 @@ duration | Number | The lifetime of the object (before its despawn)
 
 ## Parameter "target" in spawn functions
 
-When enabled, will use **dest** property instead of **loc** when defining an anchor point. The dest is a entity object of the boss skill taken from `S_ACTION_STAGE`. Its needed on some mechanics for more accurate binding to NPC in action (e.g. boss). Best practice is to use **dest** for items attached to the boss action stage, and use **loc** for items when the boss is standing (AoEs, donuts, waves, etc.).
+When enabled, will use **dest** property instead of **loc** when defining an anchor point. The dest is a entity object of the boss skill taken from `S_ACTION_STAGE`. Its needed on some mechanics for more accurate binding to NPC in action (e.g. boss).
+
+Best practice is to use **dest** for items attached to the boss action stage, and use **loc** for items when the boss is standing (AoEs, donuts, waves, etc.).
 
 ## Basic marker objects
 id | Name
