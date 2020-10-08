@@ -1,87 +1,87 @@
 All functions are described in the `Spawn` class in the file *lib/spawn.js*.
 
-### item - Создать предмет (выброшенный на землю)
-Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
-Аргумент | Значение | Использование
+### item - Spawn item
+Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
+Argument | Value | Usage
 --- | --- | --- 
-item | Число | Идентификатор предмета, см. https://teralore.com/en/items/
-angle | Число | Угол поворота относительно точки привязки (допускается отрицательное значение)
-distance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
-delay | Число | Временная задержка до спауна в миллисекундах
-duration | Число | Продолжительность спауна в миллисекундах
-#### Пример использования:
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/items/
+angle | Number | Offset angle relative to binding point (e.g. boss)
+distance | Number | Offset distance relative to binding point (1 meter = 25 units)
+delay | Number | Object spawn time delay
+duration | Number | The lifetime of the object (before its despawn)
+#### Example usage:
     { "type": "spawn", "func": "item", "args": [88704, 0, 0, 0, 1000] }
 
-### marker - Создать маркер (табличка с надписью)
-Аргументы функции: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
-Аргумент | Значение | Использование
+### marker - Spawn a marker item (sign)
+Function arguments: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
+Argument | Value | Usage
 --- | --- | --- 
-target | true, false | Использование сущности **dest** вместо **loc** при определении точки привязки
-angle | Число | Угол поворота относительно точки привязки (допускается отрицательное значение)
-distance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
-delay | Число | Временная задержка до спауна в миллисекундах
-duration | Число | Продолжительность спауна в миллисекундах
-highlight | true, false | Разрешить/запретить свечение (создание доп.объекта)
-label | [Строка, Строка], null | Тексты надписей на табличке (заголовок, текст)
-#### Пример использования:
+target | true, false | Using **dest** instead of **loc** when defining an anchor point
+angle | Number | Offset angle relative to binding point (e.g. boss)
+distance | Number | Offset distance relative to binding point (1 meter = 25 units)
+delay | Number | Object spawn time delay
+duration | Number | The lifetime of the object (before its despawn)
+highlight | true, false | Turn on the highlight marker
+label | [String, String], null | Array of text label
+#### Example usage:
     { "type": "spawn", "func": "marker", "args": [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
 
-### point - Создать точку
-Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
-Аргумент | Значение | Использование
+### point - Spawn a point
+Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
+Argument | Value | Usage
 --- | --- | --- 
-item | Число | Идентификатор предмета, см. https://teralore.com/en/gatherables/
-angle | Число | Угол поворота относительно точки привязки (допускается отрицательное значение)
-distance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
-delay | Число | Временная задержка до спауна в миллисекундах
-duration | Число | Продолжительность спауна в миллисекундах
-#### Пример использования:
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
+angle | Number | Offset angle relative to binding point (e.g. boss)
+distance | Number | Offset distance relative to binding point (1 meter = 25 units)
+delay | Number | Object spawn time delay
+duration | Number | The lifetime of the object (before its despawn)
+#### Example usage:
     { "type": "spawn", "func": "point", "args": [553, 120, 250, 0, 3000] }
 
-### vector - Создать вектор (линию)
-Аргументы функции: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
-Аргумент | Значение | Использование
+### vector - Spawn a vector figure
+Function arguments: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
+Argument | Value | Usage
 --- | --- | --- 
-item | Число | Идентификатор предмета, см. https://teralore.com/en/gatherables/
-offsetAngle | Число | Угол поворота смещения относительно точки привязки (допускается отрицательное значение)
-offsetDistance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
-angle | Число | Угол поворота вектора относительно смещения (допускается отрицательное значение)
-length | Число | Длина вектора в единицах (25 ед. = 1 метр)
-delay | Число | Временная задержка до спауна в миллисекундах
-duration | Число | Продолжительность спауна в миллисекундах
-#### Пример использования:
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
+offsetAngle | Number | Offset angle relative to binding point (e.g. boss)
+offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units)
+angle | Number | Angle of the vector direction
+length | Number | The length of the vector in units (1 meter = 25 units)
+delay | Number | Object spawn time delay
+duration | Number | The lifetime of the object (before its despawn)
+#### Example usage:
     { "type": "spawn", "func": "vector", "args": [553, 0, 0, 240, 380, 0, 2000] },
     { "type": "spawn", "func": "vector", "args": [553, 0, 0, 120, 380, 0, 2000] }
 
-### circle - Создать круг
-Аргументы функции: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
-Аргумент | Значение | Использование
+### circle - Spawn a circle figure
+Function arguments: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
+Argument | Value | Usage
 --- | --- | --- 
-target | true, false | Использование сущности **dest** вместо **loc** при определении точки привязки
-item | Число | Идентификатор предмета, см. https://teralore.com/en/gatherables/
-offsetAngle | Число | Угол поворота смещения относительно точки привязки (допускается отрицательное значение)
-offsetDistance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
-interval | Число | Интервал чередования объектов (меньшее значение - больше объектов)
-radius | Число | Радиус круга в единицах (25 ед. = 1 метр)
-delay | Число | Временная задержка до спауна в миллисекундах
-duration | Число | Продолжительность спауна в миллисекундах
-#### Пример использования:
+target | true, false | Using **dest** instead of **loc** when defining an anchor point
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
+offsetAngle | Number | Offset angle relative to binding point (e.g. boss)
+offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units)
+interval | Number | The factor of the multiplicity of objects in a circle (less value - more objects)
+radius | Number | The radius of the circle in units (1 meter = 25 units)
+delay | Number | Object spawn time delay
+duration | Number | The lifetime of the object (before its despawn)
+#### Example usage:
     { "type": "spawn", "func": "circle", "args": [true, 553, 0, 300, 12, 228, 0, 3000] }
 
-### semicircle - Создать полукруг
-Аргументы функции: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
-Аргумент | Значение | Использование
+### semicircle - Spawn a Semicircle
+Function arguments: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
+Argument | Value | Usage
 --- | --- | --- 
-degree1 | Число | Градус первой половины полукруга (допускается отрицательное значение)
-degree2 | Число | Градус второй половины полукруга (допускается отрицательное значение)
-item | Число | Идентификатор предмета, см. https://teralore.com/en/gatherables/
-offsetAngle | Число | Угол поворота смещения относительно точки привязки (допускается отрицательное значение)
-offsetDistance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
-interval | Число | Интервал чередования объектов (меньшее значение - больше объектов)
-radius | Число | Радиус круга в единицах (25 ед. = 1 метр)
-delay | Число | Временная задержка до спауна в миллисекундах
-duration | Число | Продолжительность спауна в миллисекундах
-#### Пример использования:
+degree1 | Number | Degree of the first half of the semicircle (negative values allowed)
+degree2 | Number | Degree of the second half of the semicircle (negative values allowed)
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
+offsetAngle | Number | Offset angle relative to binding point (e.g. boss)
+offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units)
+interval | Number | The factor of the multiplicity of objects in a circle (less value - more objects)
+radius | Number | The radius of the circle in units (1 meter = 25 units)
+delay | Number | Object spawn time delay
+duration | Number | The lifetime of the object (before its despawn)
+#### Example usage:
     { "type": "spawn", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
     { "type": "spawn", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
 
