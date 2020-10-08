@@ -108,16 +108,16 @@ All hooks associated with the prefix specified in the key will be added automati
 ### Event processing object parameters
 Parameter (key) | Required | Values | Usage
 --- | --- | --- | ---
-type | Да | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Определяет, какие действия будут произведены при вызове события.
-sub_type | Да(text), Возможно(spawn), Нет | message(text), notification(text), alert(text), warning(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn), bonfire(spawn) | Используется в сочетании с определенными типами.
-id | Да(spawn, marker, marker_remove, alias), Нет | Идентификатор. | Используется для спауна объекта (item id), размещения/удаления маркера на цели (gameId), указания типа костра (normal, fire, santa, blue, purple, sacrifice), a также для указания ключа записи при создании алиаса (alias).
-delay | Нет | Задержка в миллисекундах | Создает таймер, который можно использовать для задержки ЛЮБОГО события.
-sub_delay | Да(spawn), Возможно(marker), Нет | Продолжительность существования в миллисекундах. | Используется при спауне объектов или при размещении маркера на цели.
-distance | Возможно(spawn), Нет | Дистанция в единицах (1 метр = 25 ед.) | Используется при спауне (насколько далеко будет размещено относительно NPC).
-offset | Возможно(spawn), Нет | -PI, PI | Используется при спауне (угол смещения относительно NPC). **используйте это или pos**
-pos | Возможно(spawn), Нет| { x, y, z } | Используется при спауне (указание координат на карте). **используйте это или offset**
-message, message_`LANG` | Да(text), Нет | Текст, который вы хотите отобразить при выполнении записи. | Используйте с типом **text**.
-func | Да(func), Нет | Функция, которая должна вызываться при выполнении записи. | Вызов будет передан указанной функции с параметрами события, из которого оно было вызвано, такими как: `ent` - сущность объекта босса, `event` - сущность события, `handlers` - сущность обработчиков.
-args | Да(func, event), Возможно(spawn), Нет | Список аргументов функции | Определяет список аргументов, передаваемых в функцию, указанную в **func**, а также массив объектов обработки событий для типа event.
-color | Возможно(marker), Нет | red, yellow, blue | Определяет наименования цвета маркера.
-class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если это используется, событие будет выполняться только для указанного игрового класса.
+type | Да | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
+sub_type | Yes(text), Maybe(spawn), No | message(text), notification(text), alert(text), warning(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn), bonfire(spawn) | Used in conjunction with certain types.
+id | Yes(spawn, marker, marker_remove, alias), No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (normal, fire, santa, blue, purple, sacrifice), and also to specify the entry key when creating an alias (alias).
+delay | No | Delay in milliseconds | Creates a timer that can be used to delay ANY event object.
+sub_delay | Yes(spawn), Maybe(marker), No | How long in milliseconds before it acts upon it. | Used when spawning objects or when placing a marker on a target.
+distance | Maybe(spawn), No | Distance in units (1 meter = 25 units) | Used when spawning (how far will be placed relative to the NPC).
+offset | Maybe(spawn), No | -PI, PI | Used when spawning (offset angle relative to NPC). **use this or pos**
+pos | Maybe(spawn), No | { x, y, z } | Used when spawning (indicating coordinates on the map). **use this or offset**
+message, message_`LANG` | Yes(text), No | The text that you want to display when an entry is called. | Uses with type **text**.
+func | Yes(func), No | A function which should get called when an entry is called. | The call will be passed to the specified function with the parameters of the event from which it was called, such as: `ent` - the entity of the boss object, `event` - the entity of the event, `handlers` - the entity of handlers.
+args | Yes(func, event), Maybe(spawn), No | Function argument list | Defines a list of arguments to pass to the function specified by **func** and an array of event handling objects for type event.
+color | Maybe(marker), No | red, yellow, blue | Specifies the names of the player marker color.
+class_position | No | tank, dps, heal, priest, mystic, lancer | If this is used, the event will only run for the specified game class.
