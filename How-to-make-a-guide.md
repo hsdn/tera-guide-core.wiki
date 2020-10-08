@@ -119,3 +119,6 @@ func | Yes(func), No | A function which should get called when an entry is calle
 args | Yes(func, event), Maybe(spawn), No | Function argument list | Defines a list of arguments to pass to the function specified by **func** and an array of event handling objects for type event.
 color | Maybe(marker), No | red, yellow, blue | Specifies the names of the player marker color.
 class_position | No | tank, dps, heal, priest, mystic, lancer | If this is used, the event will only run for the specified game class.
+
+## Dungeon ID List
+https://teralore.com/en/instances/
