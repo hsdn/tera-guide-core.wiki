@@ -1,6 +1,6 @@
 ### Built-in commands
 Toolbox(/8) | Command description
---- | --- | ---
+--- | ---
 **guide** | Module on/off
 **guide&nbsp;gui** | Show module GUI
 **guide&nbsp;voice**<br>(default: on) | Text-to-speech (TTS) notices on/off, speech rate is set by command **guide `1`~`10`**
