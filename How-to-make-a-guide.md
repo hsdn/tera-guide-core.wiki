@@ -120,5 +120,5 @@ args | Yes(func, event), Maybe(spawn), No | Function argument list | Defines a l
 color | Maybe(marker), No | red, yellow, blue | Specifies the names of the player marker color.
 class_position | No | tank, dps, heal, priest, mystic, lancer | If this is used, the event will only run for the specified game class.
 
-## Dungeon ID List
+## Dungeon ID list
 https://teralore.com/en/instances/
