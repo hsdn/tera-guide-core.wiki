@@ -72,7 +72,7 @@ To handle the event called by the hook when the corresponding key is found in th
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex objects, calling functions, playing voice, etc. The exact list of all available parameters is described in the table below.
 
-#### An example of a complete script:
+#### An example of the complete script:
 ```js
    return {
       // the keys         // arrays of event handling objects
