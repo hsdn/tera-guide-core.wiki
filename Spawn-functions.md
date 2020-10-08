@@ -1,6 +1,6 @@
 All functions are described in the `Spawn` class in the file *lib/spawn.js*.
 
-### item - Spawn item
+### item - Spawn item (dropped to the ground)
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
