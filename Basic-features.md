@@ -33,3 +33,48 @@ Toolbox(/8) | Command description
 
 * When you enter the **guide gui** command, the module GUI is displayed, allowing you to change basic settings.   
   ![](https://i.imgur.com/7zAeYhi.png)
+
+## Configuration file format
+
+```json
+{
+    "version": 1.14,
+    "data": {
+        "enabled": true,
+        "lNotice": false,
+        "gNotice": false,
+        "stream": false,
+        "spawnObject": true,
+        "speaks": true,
+        "rate": [
+            2
+        ],
+        "cc": [
+            "</font><font color=\"#ffff00\">"
+        ],
+        "language": "auto",
+        "debug": {
+            "chat": true,
+            "all": false,
+            "s": false,
+            "am": false,
+            "ae": false,
+            "ab": false,
+            "ar": false,
+            "ad": false,
+            "h": false,
+            "ns": false,
+            "nd": false,
+            "dm": false,
+            "qb": false
+        },
+        "dungeons": {
+            "3020": {
+                "name": "Sea of Honor",
+                "verbose": true,
+                "spawnObject": true
+            }
+        }
+    }
+}
+```
