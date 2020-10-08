@@ -76,7 +76,7 @@ duration | Число | Продолжительность спауна в ми�
 --- | --- | --- 
 degree1 | Число | Градус первой половины полукруга (допускается отрицательное значение)
 degree2 | Число | Градус второй половины полукруга (допускается отрицательное значение)
-item | Число | Идентификатор предмета, см. https://teralore.com/ru/gatherables/
+item | Число | Идентификатор предмета, см. https://teralore.com/en/gatherables/
 offsetAngle | Число | Угол поворота смещения относительно точки привязки (допускается отрицательное значение)
 offsetDistance | Число | Смещение относительно точки привязки в единицах (25 ед. = 1 метр)
 interval | Число | Интервал чередования объектов (меньшее значение - больше объектов)
@@ -87,30 +87,29 @@ duration | Число | Продолжительность спауна в ми�
     { "type": "spawn", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
     { "type": "spawn", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
 
-## Основные объекты маркеров
-id | Название
+## Basic marker objects
+id | Name
 -- | --
-553 | Цилиндр с циазмами
-912 | Яйцо страуса
-445 | Эфра
-537 | Мутировавший гриб
-413 | Сладкий сеноцвет
-476 | Лазурный осколок
-548 | Отражающий корень
+553 | Cyasma Cylinder
+912 | Struthio Egg
+445 | Aefra
+537 | Mutated Mushroom
+413 | Sweet Hayblossom
+476 | Azure Shard
+548 | Reflective Root
 
 ![](http://dev.hsdn.org/git/items.png)
 
-## Объекты маркеров подсветки
-id | Название | Свечение
+## Highlight marker objects
+id | Name | Lighting
 -- | -- | --
-89542 | Диск уничтожения | Синий столб
-89543 | Диск уничтожения | Фиолетовый столб
-206960 | Ящик с дыханием мира | Красный столб
-110684 | Исключительное Парные клинки | Синий столб (без надписи)
-88704 | Памятная монета Велики | Высокий столб
+89542 | Annihilation Disc | Blue pillar of light
+89543 | Annihilation Disc | Violet pillar of light
+206960 | Zenobia's Breeze Crate | Red pillar of light
+110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name)
+88704 | Velika Banquet Coin | High pillar of light
 
 ![](http://dev.hsdn.org/git/items_markers4.png?01)
 
-## Список идентификаторов данжей
-https://teralore.com/ru/instances/  
+## Dungeon ID List
 https://teralore.com/en/instances/
