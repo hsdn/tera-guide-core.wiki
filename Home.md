@@ -1,6 +1,6 @@
 Before starting to create your own guide, please read the information provided in the sections below.
 
-Перед тем как начинать создавать свой гайд, пожалуйста ознакомьтесь с информацией, представленной в разделах ниже.
+Перед тем как начинать создавать свой гайд, пожалуйста ознакомьтесь с информацией, представленной ниже.
 
 ### Table of Contents
 
