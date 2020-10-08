@@ -1,5 +1,3 @@
-# How to make a guide
-
 First, set the debugging parameters using the commands [described here](/hsdn/tera-guide-core/wiki/Debug-settings) (to add hooks and display the necessary information), then enter the dungeon for which you want to create a guide. Once you are logged in, look in the console for the **id**. Next, create a file in the *guides* folder. The file name must consist of a dungeon id (number) with the extension ".js". The first line in the file **must be** a comment with the name of the dungeon in English (see examples in the existing files). No editing of the *config.json* file is required, all the necessary information about the configuration of the created guide will be added automatically upon entering the game.
 
 It's important to note that you will need to include the basic information in the created file:
