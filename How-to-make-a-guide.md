@@ -108,7 +108,7 @@ All hooks associated with the prefix specified in the key will be added automati
 ### Event processing object parameters
 Parameter (key) | Required | Values | Usage
 --- | --- | --- | ---
-type | Да | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
+type | Yes | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
 sub_type | Yes(text), Maybe(spawn), No | message(text), notification(text), alert(text), warning(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn), bonfire(spawn) | Used in conjunction with certain types.
 id | Yes(spawn, marker, marker_remove, alias), No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (normal, fire, santa, blue, purple, sacrifice), and also to specify the entry key when creating an alias (alias).
 delay | No | Delay in milliseconds | Creates a timer that can be used to delay ANY event object.
