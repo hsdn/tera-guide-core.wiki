@@ -1,3 +1,5 @@
+The default command is **guide**, but you can change this in your **index.js** file.
+
 All debug messages are output to the Toolbox (Tera-Proxy) console.
 
 Toolbox(/8) | Command description
