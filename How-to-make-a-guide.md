@@ -107,17 +107,17 @@ All hooks associated with the prefix specified in the key will be added automati
 Parameter (key) | Required&nbsp;for&nbsp;types | Values | Usage
 --- | --- | --- | ---
 type | Yes | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
-sub_type | Yes for `text`<br>Maybe for `spawn`<br>No | For `text`: message, notification, alert, warning, speech<br>For `spawn`: collection, item, build_object, bonfire | Used in conjunction with certain types.
-id | Yes for `spawn`, `marker`, `marker_remove`, `alias`<br>No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (normal, fire, santa, blue, purple, sacrifice), and also to specify the entry key when creating an alias (alias).
+sub_type | Yes for `text`<br><br>Maybe for `spawn`<br><br>No | For `text`: message, notification, alert, warning, speech<br><br>For `spawn`: collection, item, build_object, bonfire | Used in conjunction with certain types.
+id | Yes for `spawn`, `marker`, `marker_remove`, `alias`<br><br>No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (normal, fire, santa, blue, purple, sacrifice), and also to specify the entry key when creating an alias (alias).
 delay | No | Delay in milliseconds | Creates a timer that can be used to delay ANY event object.
-sub_delay | Yes for `spawn`<br>Maybe for `marker`<br>No | How long in milliseconds before it acts upon it. | Used when spawning objects or when placing a marker on a target.
-distance | Maybe for `spawn`<br>No | Distance in units (1 meter = 25 units) | Used when spawning (how far will be placed relative to the NPC).
-offset | Maybe for `spawn`<br>No | -PI, PI | Used when spawning (offset angle relative to NPC). **use this or pos**
-pos | Maybe for `spawn`<br>No | { x, y, z } | Used when spawning (indicating coordinates on the map). **use this or offset**
-message, message_`LANG` | Yes (text), No | The text that you want to display when an entry is called. | Uses with type **text**.
-func | Yes for `func`<br>No | A function which should get called when an entry is called. | The call will be passed to the specified function with the parameters of the event from which it was called, such as: `ent` - the entity of the boss object, `event` - the entity of the event, `handlers` - the entity of handlers.
-args | Yes for `func`, `event`<br>Maybe for `spawn`<br>No | Function argument list | Defines a list of arguments to pass to the function specified by **func** and an array of event handling objects for type event.
-color | Maybe for `marker`<br>No | red, yellow, blue | Specifies the names of the player marker color.
+sub_delay | Yes for `spawn`<br><br>Maybe for `marker`<br><br>No | How long in milliseconds before it acts upon it. | Used when spawning objects or when placing a marker on a target.
+distance | Maybe for `spawn`<br><br>No | Distance in units (1 meter = 25 units) | Used when spawning (how far will be placed relative to the NPC).
+offset | Maybe for `spawn`<br><br>No | -PI, PI | Used when spawning (offset angle relative to NPC). **use this or pos**
+pos | Maybe for `spawn`<br><br>No | { x, y, z } | Used when spawning (indicating coordinates on the map). **use this or offset**
+message, message_`LANG` | Yes for `text`<br><br>No | The text that you want to display when an entry is called. | Uses with type **text**.
+func | Yes for `func`<br><br>No | A function which should get called when an entry is called. | The call will be passed to the specified function with the parameters of the event from which it was called, such as: `ent` - the entity of the boss object, `event` - the entity of the event, `handlers` - the entity of handlers.
+args | Yes for `func`, `event`<br><br>Maybe for `spawn`<br><br>No | Function argument list | Defines a list of arguments to pass to the function specified by **func** and an array of event handling objects for type event.
+color | Maybe for `marker`<br><br>No | red, yellow, blue | Specifies the names of the player marker color.
 class_position | No | tank, dps, heal, priest, mystic, lancer | If this is used, the event will only run for the specified game class.
 
 ## Dungeon ID list
