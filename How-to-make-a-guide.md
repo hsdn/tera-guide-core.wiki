@@ -108,7 +108,7 @@ Parameter (key) | Required&nbsp;for&nbsp;types | Values | Usage
 --- | --- | --- | ---
 type | Yes | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
 sub_type | Yes: _text_<br>Maybe: _spawn_<br>No | For _text_: message, notification, alert, warning, speech<br><br>For _spawn_: collection, item, build_object, bonfire | Used in conjunction with certain types.
-id | Yes: _spawn_, _marker_, _marker_remove_, _alias_<br>No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (normal, fire, santa, blue, purple, sacrifice), and also to specify the entry key when creating an alias (alias).
+id | Yes: _spawn_, _marker_, _marker_remove_, _alias_<br>No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (_normal, fire, santa, blue, purple, sacrifice_), and also to specify the entry key when creating an alias (alias).
 delay | No | Delay in milliseconds | Creates a timer that can be used to delay ANY event object.
 sub_delay | Yes: _spawn_<br>Maybe: _marker_<br>No | How long in milliseconds before it acts upon it. | Used when spawning objects or when placing a marker on a target.
 distance | Maybe: _spawn_<br>No | Distance in units (1 meter = 25 units) | Used when spawning (how far will be placed relative to the NPC).
