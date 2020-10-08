@@ -1,5 +1,3 @@
-# tera-guide-core wiki
-
 ### Table of Contents
 
 * [How to make a guide](/hsdn/tera-guide-core/wiki/How-to-make-a-guide)
