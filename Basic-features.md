@@ -1,4 +1,6 @@
 ## Built-in commands
+The default command is **guide**, but you can change this in your **index.js** file.
+
 Toolbox(/8) | Command description
 --- | ---
 **guide** | Module on/off
