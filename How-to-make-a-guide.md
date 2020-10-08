@@ -104,7 +104,7 @@ For entries indicating NPC skill processing, the action stage value is always in
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
 ### Event processing object parameters
-Parameter (key) | Required | Values | Usage
+Parameter (key) | Required&nbsp;for&nbsp;types | Values | Usage
 --- | --- | --- | ---
 type | Yes | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
 sub_type | Yes for `text`<br>Maybe for `spawn`<br>No | For `text`: message, notification, alert, warning, speech<br>For `spawn`: collection, item, build_object, bonfire | Used in conjunction with certain types.
