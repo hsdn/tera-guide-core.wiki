@@ -4,7 +4,7 @@
 
 * [How to make a guide](/hsdn/tera-guide-core/wiki/How-to-make-a-guide)
 * [Debug settings](/hsdn/tera-guide-core/wiki/Debug-settings)
-* [Spawn-functions](/hsdn/tera-guide-core/wiki/Spawn-functions)
+* [Spawn functions](/hsdn/tera-guide-core/wiki/Spawn-functions)
 
 
 ### Оглавление
