@@ -1,5 +1,3 @@
-# Debug commands
-
 All debug messages are output to the Toolbox (Tera-Proxy) console.
 
 Toolbox(/8) | Command description
