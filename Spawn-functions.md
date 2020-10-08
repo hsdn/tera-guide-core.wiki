@@ -114,6 +114,3 @@ id | Name | Lighting
 88704 | Velika Banquet Coin | High pillar of light
 
 ![](http://dev.hsdn.org/git/items_markers4.png?01)
-
-## Dungeon ID List
-https://teralore.com/en/instances/
