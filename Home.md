@@ -2,7 +2,7 @@ Before starting to create your own guide, please read the information provided i
 
 Перед тем как начинать создавать свой гайд, пожалуйста ознакомьтесь с информацией, представленной ниже.
 
-### Table of Contents
+### Contents
 
 * [Basic features](/hsdn/tera-guide-core/wiki/Basic-features)
 * [How to make a guide](/hsdn/tera-guide-core/wiki/How-to-make-a-guide)
