@@ -22,15 +22,15 @@ guide&nbsp;debug&nbsp;status | Display the status of all debug mode settings.
 ## Event handler commands
 Toolbox(/8) | Command description
 --- | ---
-guide&nbsp;event&nbsp;load&nbsp;`zone` | Загрузить указанный в параметре `zone` гайд (указывается id данжа из списка поддерживаемых). Допустимо указание значения **test** для чтения гайда из файла *guides/test.js* (пример файла https://github.com/hsdn/tera-guide/wiki/Test-Guide). При загрузке будут добавлены все хуки, связанные с гайдом.
-guide&nbsp;event&nbsp;reload | Перезагрузить конфигурацию и хуки текущего загруженного гайда.
-guide&nbsp;event&nbsp;unload | Выгрузить всю конфигурацию и удалить хуки для текущего загруженного гайда.
-guide&nbsp;event&nbsp;trigger&nbsp;`key` | Выполнить событие из загруженного гайда, где `key` указывается ключ события.
-guide&nbsp;event&nbsp;spawn&nbsp;`context` | Создать объект (предмет, табличка и т.д.), где `context` указывается запись в формате JSON.
-guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое сообщение в чат или на экран, где `context` указывается запись в формате JSON.
+guide&nbsp;event&nbsp;load&nbsp;`zone` | Load the guide specified in the `zone` parameter (specifies the dungeon id from the list of supported). The **test** value can be specified to read the guide from the *guides/test.js * file ([example file](*)). All hooks associated with the guide will be added on upload.
+guide&nbsp;event&nbsp;reload | Reload the configuration and hooks of the currently loaded guide.
+guide&nbsp;event&nbsp;unload | Unload all configuration and remove hooks for the currently loaded guide.
+guide&nbsp;event&nbsp;trigger&nbsp;`key` | Execute an event from the loaded guide, where `key` is the event key.
+guide&nbsp;event&nbsp;spawn&nbsp;`context` | Create an object (item, sign, etc.), where `context` specifies a record in JSON format.
+guide&nbsp;event&nbsp;text&nbsp;`context` | Display a text message in the chat or on the screen, where `context` specifies a record in JSON format.
 
-### Примеры
+### Examples
     /8 guide event load 3026
     /8 guide event trigger "s-3026-1000-2153-0"
-    /8 guide event text '{"sub_type":"message","message":"Сообщение"}'
+    /8 guide event text '{"sub_type":"message","message":"My Message"}'
     /8 guide event spawn '{"sub_type":"item","id":"88704","sub_delay":"999999"}'
