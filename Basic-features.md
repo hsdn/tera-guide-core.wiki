@@ -1,0 +1,35 @@
+### Built-in commands
+Toolbox(/8) | Command description
+--- | --- | ---
+**guide** | Module on/off
+**guide&nbsp;gui** | Show module GUI
+**guide&nbsp;voice**<br>(default: on) | Text-to-speech (TTS) notices on/off, speech rate is set by command **guide `1`~`10`**
+**guide&nbsp;lNotice**<br>(default: off) | Send notices to chat channel "Notice" instead of on-screen messages on/off
+**guide&nbsp;gNotice**<br>(default: off) | Send notices to party chat channel on/off
+**guide&nbsp;`1`~`10`**<br>(default: 2) | Set TTS speech rate
+**guide&nbsp;spawnObject**<br>(default: on) | Spawn marker objects on/off
+**guide&nbsp;stream**<br>(default: off) | Streamer Mode on/off (hide all notices and objects, TTS will played)
+**guide&nbsp;dungeons** | List of all supported dungeons and its ids
+**guide&nbsp;verbose&nbsp;`id`**<br>(default: on for all) | Send notices for specified by `id` dungeon on/off
+**guide&nbsp;spawnObject&nbsp;`id`**<br>(default: on for all) | Spawn marker objects for specified by `id` dungeon on/off
+**guide&nbsp;help** | List of supported commands
+
+### Notices settings
+
+* On screen (on bottom side) and chat notices, if **lNotice** parameter is *on*.   
+  ![](https://i.imgur.com/BPlK58M.png)
+
+* When **gNotice** parameter is *on*, notices will also be sent to party chat channel.   
+
+* The message on top side of the screen, if **lNotice** parameter is *off* (by default).     
+  ![](https://i.imgur.com/r2bb8Wc.png)   
+  You can set the color for this type of notices using the commands or GUI (also change color in the Toolbox chat).   
+
+* When Streamer Mode is *on* (**stream** parameter), all text notices ONLY sent to Toolbox(/8) chat channel, but TTS notices will be played.   
+
+* To disable or enable TTS notifications, use the **guide voice** command.   
+
+### Module GUI
+
+* When you enter the **guide gui** command, the module GUI is displayed, allowing you to change basic settings.   
+  ![](https://i.imgur.com/7zAeYhi.png)
