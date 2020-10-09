@@ -71,7 +71,7 @@ Examples:
 
 Type&nbsp;`type` | Add. parameters | Description
 --- | --- | ---
-spawn, spawn_func | `func`,&nbsp;`args` | Create an object or figure, the type of which is indicated in the add. parameter `func`. More about types [read here] (/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
+spawn, spawn_func | `func`,&nbsp;`args` | Create an object or figure, the type of which is indicated in the add. parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
 
 Examples:
 ```
