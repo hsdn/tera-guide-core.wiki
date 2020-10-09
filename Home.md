@@ -13,6 +13,6 @@ Before starting to create your own guide, please read the information provided i
 
 * [Основные возможности](/hsdn/tera-guide-core/wiki/Основные-возможности)
 * [Как создать гайд](/hsdn/tera-guide-core/wiki/Как-создать-гайд)
-* [Параметры обработки событий](/hsdn/tera-guide-core/wiki/Параметры-обработки-событий)
+* [Типы обработки событий](/hsdn/tera-guide-core/wiki/Типы-обработки-событий)
 * [Режим отладки](/hsdn/tera-guide-core/wiki/Режим-отладки)
 * [Функции спауна](/hsdn/tera-guide-core/wiki/Функции-спауна)
