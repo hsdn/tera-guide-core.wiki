@@ -103,19 +103,4 @@ For entries indicating NPC skill processing, the action stage value is always in
 
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
-### Event processing object parameters
-Parameter (key) | Required&nbsp;for&nbsp;types | Values&nbsp;description | Usage
---- | --- | --- | ---
-type | Yes | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Determines what actions will be performed when the event is called.
-sub_type | Yes: _text_<br>Maybe: _spawn_<br>No | For _text_: message, notification, alert, warning, speech<br><br>For _spawn_: collection, item, build_object, bonfire | Used in conjunction with certain types.
-id | Yes: _spawn_, _marker_, _marker_remove_, _alias_<br>No | Identifier. | It is used to spawn an object (item id), place/remove a marker on a target (gameId), specify the type of fire (_normal, fire, santa, blue, purple, sacrifice_), and also to specify the entry key when creating an alias (alias).
-delay | No | Delay in milliseconds | Creates a timer that can be used to delay ANY event object.
-sub_delay | Yes: _spawn_<br>Maybe: _marker_<br>No | How long in milliseconds before it acts upon it. | Used when spawning objects or when placing a marker on a target.
-distance | Maybe: _spawn_<br>No | Distance in units (1 meter = 25 units) | Used when spawning (how far will be placed relative to the NPC).
-offset | Maybe: _spawn_<br>No | -PI, PI | Used when spawning (offset angle relative to NPC). **use this or pos**
-pos | Maybe: _spawn_<br>No | { x, y, z } | Used when spawning (indicating coordinates on the map). **use this or offset**
-message, message__LANG_ | Yes: _text_<br>No | The text that you want to display when an entry is called. | Uses with type **text**.
-func | Yes: _func_<br>No | A function which should get called when an entry is called. | The call will be passed to the specified function with the parameters of the event from which it was called, such as: _ent_ - the entity of the boss object, _event_ - the entity of the event, _handlers_ - the entity of handlers.
-args | Yes: _func_, _event_<br>Maybe: _spawn_<br>No | Function argument list | Defines a list of arguments to pass to the function specified by **func** and an array of event handling objects for type event.
-color | Maybe: _marker_<br>No | red, yellow, blue | Specifies the names of the player marker color.
-class_position | No | tank, dps, heal, priest, mystic, lancer | If this is used, the event will only run for the specified game class.
+[Event handling types](/hsdn/tera-guide-core/wiki/Event-handling-types)
