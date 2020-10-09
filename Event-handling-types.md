@@ -28,10 +28,10 @@ Example:
 
 Type&nbsp;(type) | Sub type&nbsp;(sub_type) | Description
 --- | --- | --- 
-text | message | Display a text message on the screen (green background).<br>![](Https://i.imgur.com/JIzjhEf.png)
-text | alert | Display text message on screen (red background).<br>![](Https://i.imgur.com/pIfnaUi.png)
-text | warning | Display a text message on the screen (blue background).<br>![](Https://i.imgur.com/fwP78Zq.png)
-text | notification | Send a text message of the raid leader.<br>![](Https://i.imgur.com/k79SP2X.png)
+text | message | Display a text message on the screen (green background).<br>![](https://i.imgur.com/JIzjhEf.png)
+text | alert | Display text message on screen (red background).<br>![](https://i.imgur.com/pIfnaUi.png)
+text | warning | Display a text message on the screen (blue background).<br>![](https://i.imgur.com/fwP78Zq.png)
+text | notification | Send a text message of the raid leader.<br>![](https://i.imgur.com/k79SP2X.png)
 text | speech | Play voice message.
 
 Examples:
