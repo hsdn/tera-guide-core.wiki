@@ -28,7 +28,7 @@ For making a script, a specific format is used, defined as a JavaScript object `
 
 #### Array keys format
 
-The key is a string, separated by "-" characters, consisting of: a prefix (indicating the type of event being monitored), a zone ID **huntingZoneId** (dungeon or location id), a boss/mob ID **templateId**, and tracked information (boss hp%, skill id, skill animation stage, etc.).
+The key is a string, separated by "-" characters, consisting of: a prefix (indicating the type of event being monitored), a zone ID **huntingZoneId** (dungeon or location ID), a boss/mob ID **templateId**, and tracked information (boss hp%, skill ID, skill animation stage, etc.).
 
 Key example:
 ```
@@ -36,7 +36,7 @@ Key example:
 ```
 `s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
 `735` - dungeon ID (usually the same as guide ID).   
-`1000` - boss id (the first boss usually has an id 1000, the second boss 2000, etc.).   
+`1000` - boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
 `304` - boss skill ID (format may differ depending on the specified guide type, see below).   
 `0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
@@ -99,7 +99,7 @@ The prefix `nd` means handle of despawn events (triggered after death/wipe of th
 The prefix `dm` means handle of the Dungeon Message.   
 The prefix `qb` means handle of the Quest Balloon.
 
-For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with id 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
+For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
 
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
