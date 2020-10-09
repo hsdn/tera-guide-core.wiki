@@ -6,6 +6,7 @@ Before starting to create your own guide, please read the information provided i
 
 * [Basic features](/hsdn/tera-guide-core/wiki/Basic-features)
 * [How to make a guide](/hsdn/tera-guide-core/wiki/How-to-make-a-guide)
+* [Event handling types](/hsdn/tera-guide-core/wiki/Event-handling-types)
 * [Debug settings](/hsdn/tera-guide-core/wiki/Debug-settings)
 * [Spawn functions](/hsdn/tera-guide-core/wiki/Spawn-functions)
 
