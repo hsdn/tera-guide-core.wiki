@@ -24,7 +24,9 @@ Example:
 
 ## Entity object (binding point)
 
-A special object containing the entity of data about the NPC or player placed on the map. The entity is used for bind to coordinates of the boss, NPC, animation, etc. The definition and transfer of this entity to the spawn function occurs automatically when the event handler is called. If the handler was called from within the context of a function called with a handler of type **func**, entity transfer occurs automatically by writing and reading the **ent** variable (which is not required in the arguments).
+A special object containing the entity of data about the NPC or player placed on the map. The entity is used for bind to coordinates of the boss, NPC, animation, etc. The definition and transfer of this entity to the spawn function occurs automatically when the event handler is called.
+
+If the handler was called from within the context of a function called with a handler of type **func**, entity transfer occurs automatically by writing and reading the **ent** variable (which is not required in the arguments).
 
 ## Available event types
 
