@@ -36,7 +36,14 @@ Each entry of the object specified in `return` is a key (property), the value of
 
 ### Array keys format
 
-The key is a string, separated by "-" characters, consisting of: a prefix (indicating the type of event being monitored), a zone ID **huntingZoneId** (dungeon or location ID), a boss/mob ID **templateId**, and tracked information (boss hp%, skill ID, skill animation stage, etc.).
+The key is a string, separated by "-" characters, in the format:
+``
+Prefix-huntingZoneId-templateId-Information
+``
+* **Prefix** - Indicates the type of the triggered event.
+* **huntingZoneId** - Zone identifier (dungeon or location ID).
+* **templateId** - Boss/mob ID.
+* **Information** - Boss HP%, skill ID, skill animation stage, etc.).
 
 Key example:
 ```
