@@ -7,7 +7,7 @@ Read more about event handling [here](https://github.com/hsdn/tera-guide-core/wi
 There is a possibility of specifying a time pause, allowing to delay the execution of an event. Setting the delay is possible  **for any type** of event, for this the optional parameter **`delay`** is set, the value of which is a number in milliseconds.
 
 Example:
-```
+```js
 { type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение", delay: 3000 }
 ```
 
@@ -18,7 +18,7 @@ To bind a specific event to the required playable character class, the optional 
 If this parameter is specified, the event will be executed only for the specified game class of the player.
 
 Example:
-```
+```js
 { type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: "heal" }
 ```
 
@@ -72,7 +72,7 @@ despawn_all | No | No | Remove all spawned items and items.
 It is allowed to specify additional parameters responsible for the positioning of the spawned items: **`distance`** (distance in units, 1 meter = 25 units), **`angle`** (offset angle), **`pos`** (coordinates on the map as an object `{ x: n, y: n, z: n }`). It is not allowed to specify the **`distance`**/**`angle`** with **`pos`** parameters together.
 
 Examples:
-```
+```js
 { type: "spawn", sub_type: "item", id: 206960, offset: 45, distance: 100, sub_delay: 2000 },
 { type: "spawn", sub_type: "item", id: 206960, pos: { x: 53192, y: 100761, z: 14233 }, sub_delay: 2000 },
 ```
@@ -86,7 +86,7 @@ Type&nbsp;`type` | Parameters | Description
 spawn, spawn_func | `func`,&nbsp;`args` | Create an item or figure, the type of which is specified in the parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
 
 Examples:
-```
+```js
 { type: "spawn", func: "item", args: [88704, 0, 100, 0, 2000] },
 { type: "spawn", func: "marker", args: [false, 0, 100, 2000, 2000, true, ["Test", "Marker"]] },
 { type: "spawn", func: "point", args: [537, 0, 100, 4000, 2000] },
@@ -108,7 +108,7 @@ marker_remove | `id` | Remove the placed marker by identifier, which is specifie
 marker_remove_all | No | Remove all placed markers (only markers placed by the script will be removed).
 
 Examples:
-```
+```js
 { type: "marker", color: "red", sub_delay: 2000 },
 { type: "marker", color: "yellow", delay: 2000, sub_delay: 2000 },
 { type: "marker", color: "blue", delay: 4000, sub_delay: 50000 },
@@ -127,7 +127,7 @@ alias | `id` | Execute an existing event from the script, the identifier of whic
 stop_timers | No | Stop all event delay timers, preventing their execution. The timers specified for some types of handlers in the `sub_delay` parameter are also stopped, so after stopping the timers, all spawned items or markers will not be removed.
 
 Examples:
-```
+```js
 { type: "func", func: test_event, args: ["Foo", "Bar"] },
 { type: "event", args: [{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" }] },
 { type: "alias", id: "s-735-1000-111-0" },
