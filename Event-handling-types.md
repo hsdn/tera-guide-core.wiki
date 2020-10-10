@@ -4,7 +4,7 @@ Read more about event handling [here](https://github.com/hsdn/tera-guide-core/wi
 
 ## Delay events
 
-There is a possibility of specifying a time pause, allowing to postpone (delay) the execution of events. To specify the time delay, **for all types** of event, you can specify an optional parameter **`delay`**, the value of which is a number in milliseconds.
+There is a possibility of specifying a time pause, allowing to postpone (delay) the execution of event. To specify the time delay, **for all types** of event, you can specify an optional parameter **`delay`**, the value of which is a number in milliseconds.
 
 Example:
 ```
