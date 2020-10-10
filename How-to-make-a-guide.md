@@ -32,6 +32,8 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 Each entry of the object specified in `return` is a key (property), the value of which specifies an array `[...]` with objects `{...}` (no more than 30 items), containing the parameters required for event processing. The key and event handling object formats are described below.
 
+***
+
 ### Array keys format
 
 The key is a string, separated by "-" characters, consisting of: a prefix (indicating the type of event being monitored), a zone ID **huntingZoneId** (dungeon or location ID), a boss/mob ID **templateId**, and tracked information (boss hp%, skill ID, skill animation stage, etc.).
