@@ -42,9 +42,9 @@ text | message | Display a text message on the screen (green background).<br>![]
 text | alert | Display text message on screen (red background).<br>![](https://i.imgur.com/pIfnaUi.png)
 text | warning | Display a text message on the screen (blue background).<br>![](https://i.imgur.com/fwP78Zq.png)
 text | notification | Send a text message of the raid leader.<br>![](https://i.imgur.com/k79SP2X.png)
-text | speech | Play voice message.
+text | speech | Play voice message (TTS).
 
-In addition to displaying text messages on the screen, TTS notifications are also played (regardless of the specified handler subtype). To forcefully disable TTS notifications, you must use the optional `voice` parameter with the value **false**.
+In addition to displaying text messages on the screen, TTS notifications are also played (regardless of the specified handler subtype). To forcefully disable TTS notifications, you must use the optional `speech` parameter with the value **false**.
 
 Examples:
 ```js
