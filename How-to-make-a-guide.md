@@ -50,21 +50,19 @@ Key example:
 
 #### Key prefixes
 
-The prefix `s` means handle a NPC skill processing.   
-The prefix `h` means handle the health of the NPC. For example, `h-735-1000-60` means that the event will trigger at 60% health.   
-The Prefix `a` means handle a abnormality. However in addition to this there are subtypes to abnormalities:
-Subtype | Effect
+Prefix | Description
 --- | ---
-m | The abnormality was applied by a mob to you.
-e | The abnormality was applied by server to you. 
-b | The abnormality was applied to the boss.
-r | The abnormality has been removed.
-d | The abnormality has been removed from the boss.
-
-The prefix `ns` means handle of spawn events (executed when a boss spawns).   
-The prefix `nd` means handle of despawn events (triggered after death/wipe of the boss).   
-The prefix `dm` means handle of the Dungeon Message.   
-The prefix `qb` means handle of the Quest Balloon.
+s | Skill processing of the NPC (boss).
+h | Health level of the NPC (boss).
+am | Abnormality was applied by a NPC (boss) to you.
+ae | Abnormality was applied by server to you.
+ab | Abnormality was applied to the NPC (boss).
+ar | Abnormality has been removed from you.
+ad | Abnormality has been removed from the NPC (boss).
+ns | Spawn events (executed when a boss spawns).   
+nd | Despawn events (triggered after death/wipe of the boss).   
+dm | Dungeon Message events.   
+qb | Quest Balloon events.
 
 For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
 
