@@ -1,4 +1,4 @@
-Several types of event handling are available, allowing you to specify certain actions in the guide script as a reaction to a registered dungeon event (hook). For each individual type of handlers, it is possible to specify additional parameters to customize the processing behavior. Below is a table of all types of handlers and parameters.
+Several types of event handling are available, allowing you to specify certain actions in the guide script as a reaction to a registered dungeon event (hook). For each individual type of handlers, it is possible to specify additional parameters to customize the processing behavior. Below is a table of all types of handlers and their parameters.
 
 Read more about event handling [here](https://github.com/hsdn/tera-guide-core/wiki/How-to-make-a-guide).
 
