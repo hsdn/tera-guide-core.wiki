@@ -119,7 +119,7 @@ All available types and parameters of event processing objects described [here](
 
 ## Record links (aliases)
 
-In addition to the standard record format (key - array), it is possible to create records that refer to other records in the file. To do this, instead of an array of objects, in the key value, you should specify a string containing the name of another key that exists in the file.
+In addition to the standard record format (key - array), it is possible to create records that refer to other existing records in the guide file. To do this, instead of an array of objects, in the key value, you should specify a string containing the name of another key that exists in the file.
 
 Usage example:
 ```
