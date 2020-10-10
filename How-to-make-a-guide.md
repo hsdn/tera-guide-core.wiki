@@ -111,7 +111,7 @@ Example object:
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex figures, calling functions, playing voice, etc. The exact list of all available parameters is described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
-#### Event-handling-types
+#### Event handling types
 
 All available types and parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
