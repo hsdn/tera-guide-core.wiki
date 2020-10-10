@@ -42,10 +42,10 @@ The **key** and **event handling object** formats are described below.
 ### Array keys format
 
 The key is a string, separated by "-" characters, in the format: `Prefix-huntingZoneId-templateId-Information`
-* `Prefix` - Indicates the type of the triggered event.
-* `huntingZoneId` - Zone identifier (dungeon or location ID).
-* `templateId` - Identifier of NPC/boss/mob.
-* `Information` - Boss HP%, skill ID, skill animation stage, etc.).
+* Prefix - Indicates the type of the triggered event.
+* huntingZoneId - Zone identifier (dungeon or location ID).
+* templateId - Identifier of NPC/boss/mob.
+* Information - Boss HP%, skill ID, skill animation stage, etc.).
 
 #### Key prefixes
 
