@@ -44,7 +44,7 @@ text | warning | Display a text message on the screen (blue background).<br>![](
 text | notification | Send a text message of the raid leader.<br>![](https://i.imgur.com/k79SP2X.png)
 text | speech | Play message by Text-to-Speech (TTS).
 
-In addition to displaying text messages on the screen, the specified text is also duplicated by TTS notification (regardless of the specified handler subtype). To forcefully disable Text-to-Speech notification, you must use the optional `speech` parameter with the value **false**.
+In addition to displaying text messages on the screen, the specified text is also duplicated by TTS notification (regardless of the specified handler subtype). To forcefully disable TTS notification, you must use the optional `speech` parameter with the value **false**.
 
 Examples:
 ```js
