@@ -56,7 +56,7 @@ Examples:
 
 ### Built-in object spawning methods
 
-**Important!** All types of events that use this methods of spawning objects require specifying the mandatory parameter **`sub_delay`**, which specified the display time of the created object. The parameter value is a number in milliseconds.
+**Important!** All types of events that use this methods of spawning items require specifying the mandatory parameter **`sub_delay`**, which specified the display time of the created object. The parameter value is a number in milliseconds.
 
 It is possible to use the optional parameter **`force_gameId`** to specify a unique identifier used for despawn of an object by the **despawn** handler.
 
@@ -67,9 +67,9 @@ spawn | item | No | Create an item dropped to the ground.
 spawn | build_object | No | Create an object (sign).
 spawn | bonfire | `id` | Create a bonfire. In parameter `id` can be specified with the following values: _normal, fire, santa, blue, purple, sacrifice_
 despawn | No | `id` | Delete the spawned item specified in parameter `id` (specified when creating the item in the `force_gameid` parameter).
-despawn_all | No | No | Remove all spawned objects and items.
+despawn_all | No | No | Remove all spawned items and items.
 
-It is allowed to specify additional parameters responsible for the positioning of the created objects: **`distance`** (distance in units, 1 meter = 25 units), **`offset`** (offset angle relative to NPC), **`pos`** (coordinates on the map as an object `{ x: n, y: n, z: n }`). It is not allowed to specify the **`offset`** and **`pos`** parameters together.
+It is allowed to specify additional parameters responsible for the positioning of the spawned items: **`distance`** (distance in units, 1 meter = 25 units), **`offset`** (offset angle relative to NPC), **`pos`** (coordinates on the map as an object `{ x: n, y: n, z: n }`). It is not allowed to specify the **`offset`** and **`pos`** parameters together.
 
 Examples:
 ```
@@ -124,7 +124,7 @@ Type&nbsp;`type`| Parameter | Description
 func | `func` | Call the specified function in parameter `func` with the following arguments: <br>**ent** - entity object (event binding point),<br>**event** - current event data object,<br>**handlers** - instance of handlers class.<br><br>Is possible sending an additional arguments to the called function (to the start of the argument list) using the array `[...]` specified in the optional `args` parameter.<br><br>When a function is called by this handler, the current binding point is written to the **ent** variable, which allows using the object spawn methods inside the called function without manually binding them to the current binding point.
 event | `args` | Execute the event or chain of events specified (listed as objects) in the array `[...]` in the parameter `args`.
 alias | `id` | Execute an existing event from the script, the identifier of which is specified in parameter `id`. It is not allowed to specify a custom key value as an identifier value.
-stop_timers | No | Stop all event delay timers.
+stop_timers | No | Stop all event delay timers, preventing their execution. The timers specified for some types of handlers in the `sub_delay` parameter are also stopped, so after stopping the timers, all spawned items or markers will not be removed.
 
 Examples:
 ```
