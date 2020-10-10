@@ -74,15 +74,6 @@ Example object:
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex figures, calling functions, playing voice, etc. The exact list of all available parameters is described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
-#### An example of the complete script:
-```js
-   return {
-      // the keys         // arrays of event handling objects
-      "s-735-1000-304-0": [{ type: "text", sub_type: "message", message: "Out", message_RU: "От него" }],
-      "s-735-1000-305-0": [{ type: "text", sub_type: "message", message: "In", message_RU: "К нему" }],
-   };
-```
-
 ### Key prefixes
 Prefix a means handle a abnormality. However in addition to this there are subtypes to abnormalities:
 
@@ -106,4 +97,14 @@ For entries indicating NPC skill processing, the action stage value is always in
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
 ### Event-handling-types
+
 All available types and parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
+
+## An example of the complete script:
+```js
+   return {
+      // the keys         // arrays of event handling objects
+      "s-735-1000-304-0": [{ type: "text", sub_type: "message", message: "Out", message_RU: "От него" }],
+      "s-735-1000-305-0": [{ type: "text", sub_type: "message", message: "In", message_RU: "К нему" }],
+   };
+```
