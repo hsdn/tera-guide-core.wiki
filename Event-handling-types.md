@@ -11,7 +11,7 @@ Example:
 { type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение", delay: 3000 }
 ```
 
-## Binding events to game classes
+## Events filtering by game classes
 
 To bind a specific event to the required playable character class, the optional **`class_position`** parameter is used, in the value of which the following words are allowed: _tank, dps, heal, priest, mystic, lancer_. If this parameter is specified, the event will be executed only for the specified game class.
 
@@ -19,6 +19,10 @@ Example:
 ```
 { type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: "heal" }
 ```
+
+## Binding point (entity)
+
+A special object containing the entity of data about the NPC or player placed on the map. The entity is used for bind to coordinates of the boss, NPC, animation, etc. The definition and transfer of this entity to the spawn function occurs automatically when the event handler is called. If the handler was called from within the context of a function called with a handler of type **func**, entity transfer occurs automatically by writing and reading the **ent** variable (which is not required in the arguments).
 
 ## Available event types
 
