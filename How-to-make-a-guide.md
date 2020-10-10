@@ -46,6 +46,29 @@ Key example:
 `304` - boss skill ID (format may differ depending on the specified guide type, see below).   
 `0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
+### Key prefixes
+
+Prefix a means handle a abnormality. However in addition to this there are subtypes to abnormalities:
+
+Subtype | Effect
+--- | ---
+m | The abnormality was applied by a mob to you.
+e | The abnormality was applied by server to you. 
+b | The abnormality was applied to the boss.
+r | The abnormality has been removed.
+d | The abnormality has been removed from the boss.
+
+The prefix `s` means handle a NPC skill processing.   
+The prefix `h` means handle the health of the NPC. For example, `h-735-1000-60` means that the event will trigger at 60% health.   
+The prefix `ns` means handle of spawn events (executed when a boss spawns).   
+The prefix `nd` means handle of despawn events (triggered after death/wipe of the boss).   
+The prefix `dm` means handle of the Dungeon Message.   
+The prefix `qb` means handle of the Quest Balloon.
+
+For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
+
+All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
+
 ### Guide types (skill ID ranges)
 
 There are several types of boss skill ID formatting designed to make scripting easier. For example, if you want all boss skills to take the state of his rage, you can specify the type `SP`, after which an additional number will be added at the beginning of the identifier, indicating the status of the boss. Below is a table with a description of all types.
@@ -77,28 +100,6 @@ Example object:
 `message` and` message_RU` - text messages in different languages.
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex figures, calling functions, playing voice, etc. The exact list of all available parameters is described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
-
-### Key prefixes
-Prefix a means handle a abnormality. However in addition to this there are subtypes to abnormalities:
-
-Subtype | Effect
---- | ---
-m | The abnormality was applied by a mob to you.
-e | The abnormality was applied by server to you. 
-b | The abnormality was applied to the boss.
-r | The abnormality has been removed.
-d | The abnormality has been removed from the boss.
-
-The prefix `s` means handle a NPC skill processing.   
-The prefix `h` means handle the health of the NPC. For example, `h-735-1000-60` means that the event will trigger at 60% health.   
-The prefix `ns` means handle of spawn events (executed when a boss spawns).   
-The prefix `nd` means handle of despawn events (triggered after death/wipe of the boss).   
-The prefix `dm` means handle of the Dungeon Message.   
-The prefix `qb` means handle of the Quest Balloon.
-
-For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
-
-All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
 ### Event-handling-types
 
