@@ -23,9 +23,9 @@ guide&nbsp;debug&nbsp;status | Status of all debug mode settings.
 Toolbox(/8) | Command description
 --- | ---
 guide&nbsp;event&nbsp;load&nbsp;`zone` | Load the guide specified in the `zone` parameter (specifies the dungeon id from the list of supported). The **test** value can be specified to read the guide from the *guides/test.js * file ([example file](/hsdn/tera-guide-core/wiki/Test-guide-file)). All hooks associated with the guide will be added on upload.
-guide&nbsp;event&nbsp;reload | Reload the configuration and hooks of the currently loaded guide.
-guide&nbsp;event&nbsp;unload | Unload all configuration and remove hooks for the currently loaded guide.
-guide&nbsp;event&nbsp;trigger&nbsp;`key` | Execute an event from the loaded guide, where `key` is the event key.
+guide&nbsp;event&nbsp;[r]eload | Reload the configuration and hooks of the currently loaded guide.
+guide&nbsp;event&nbsp;[u]nload | Unload all configuration and remove hooks for the currently loaded guide.
+guide&nbsp;event&nbsp;[t]rigger&nbsp;`key` | Execute an event from the loaded guide, where `key` is the event key.
 guide&nbsp;event&nbsp;spawn&nbsp;`context` | Create an object (item, sign, etc.), where `context` specifies a record in JSON format.
 guide&nbsp;event&nbsp;text&nbsp;`context` | Display a text message in the chat or on the screen, where `context` specifies a record in JSON format.
 
