@@ -160,7 +160,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 In addition to the standard record format (key - array), it is possible to create records that refer to other existing records in the guide file. To do this, instead of an array of objects, in the key value, you should specify a string containing the name of another key that exists in the file.
 
 Usage example:
-```
+```js
 module.exports = (dispatch, handlers, guide, lang) => {
 	return {
 		"s-3034-1003-205-0": [{type: "text", sub_type: "message", message: "Wind (Kaia)" }],
