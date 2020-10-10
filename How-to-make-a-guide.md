@@ -25,10 +25,10 @@ module.exports = (dispatch, handlers, guide, lang) => {
 	}; 
 };
 ```
-`dispatch` - instance of the Dispatch class (the module instance is available as `dispatch._mod`).   
-`handlers` - instance of the Handlers class that contains all the event handler functions.   
-`guide` - data object of the loaded guide.   
-`lang` - language setting data object.
+* `dispatch` - instance of the Dispatch class (the module instance is available as `dispatch._mod`).
+* `handlers` - instance of the Handlers class that contains all the event handler functions.
+* `guide` - data object of the loaded guide.
+* `lang` - language setting data object.
 
 Each entry of the object specified in `return` is a key (property), the value of which specifies an array `[...]` with objects `{...}` (no more than 30 items), containing the parameters required for event processing. The key and event handling object formats are described below.
 
