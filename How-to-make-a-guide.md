@@ -19,8 +19,8 @@ module.exports = (dispatch, handlers, guide, lang) => {
 	return {
 		// the script of the guide is placed here
 
-     		"Key 1": [/* array of event handling objects */],
-     		"Key 2": [/* array of event handling objects */],
+     		"Key-1": [/* array of event handling objects */],
+     		"Key-2": [/* array of event handling objects */],
      		// ...
 	}; 
 };
