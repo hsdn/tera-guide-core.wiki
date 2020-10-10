@@ -44,6 +44,8 @@ text | warning | Display a text message on the screen (blue background).<br>![](
 text | notification | Send a text message of the raid leader.<br>![](https://i.imgur.com/k79SP2X.png)
 text | speech | Play voice message.
 
+In addition to displaying text messages on the screen, TTS notifications are also played (regardless of the specified handler subtype). To forcefully disable TTS notifications, you must use the optional `voice` parameter with the value **false**.
+
 Examples:
 ```js
 { type: "text", sub_type: "message", message: "Standard text", message_RU: "Стандартное сообщение" },
