@@ -1,3 +1,18 @@
+Functional module for creating your own guides for dungeons, bosses and mechanics. With this set of features, you can create your guide in any translation, for this you just need to write a simple script and require the **tera-guide-core** module into your index.js.
+
+The guides based on this module can be found here: https://github.com/hsdn/tera-guide
+
+## Features
+
+* Complete tools for custom guides creation for your favorite dungeons.
+* Support for the features to add your languages translations.
+* Built-in GUI support for all guide settings.
+* Support for voice notifications (Windows TTS module is used).
+* Flexible and powerful functionality for scripting guides.
+* Automatically generated dungeon list based on game client files.
+* Used modern JavaScript for improved performance.
+* To handle all events and hooks used nodejs EventEmitter.
+
 ## Built-in commands
 The default command is **guide**, but you can change this in your **index.js** file.
 
