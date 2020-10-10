@@ -25,10 +25,10 @@ module.exports = (dispatch, handlers, guide, lang) => {
 	}; 
 };
 ```
-* `dispatch` - instance of the Dispatch class (the module instance is available as `dispatch._mod`).   
-* `handlers` - instance of the Handlers class that contains all the event handler functions.   
-* `guide` - data object of the loaded guide.   
-* `lang` - language setting data object.
+`dispatch` - instance of the Dispatch class (the module instance is available as `dispatch._mod`).   
+`handlers` - instance of the Handlers class that contains all the event handler functions.   
+`guide` - data object of the loaded guide.   
+`lang` - language setting data object.
 
 Each entry of the object specified in `return` is a key (property), the value of which specifies an array `[...]` with objects `{...}` (no more than 30 items), containing the parameters required for event processing. The key and event handling object formats are described below.
 
@@ -49,11 +49,11 @@ Key example:
 ```
 "s-735-1000-304-0": [...]
 ```
-* `s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
-* `735` - dungeon ID (usually the same as guide ID).   
-* `1000` - boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
-* `304` - boss skill ID (format may differ depending on the specified guide type, see below).   
-* `0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
+`s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
+`735` - dungeon ID (usually the same as guide ID).   
+`1000` - boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
+`304` - boss skill ID (format may differ depending on the specified guide type, see below).   
+`0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
 #### Key prefixes
 
