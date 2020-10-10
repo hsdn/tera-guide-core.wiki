@@ -70,7 +70,7 @@ Key example:
 `s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
 `735` - dungeon ID (usually the same as guide ID).   
 `1000` - boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
-`304` - boss skill ID (format may differ depending on the specified guide type, see below).   
+`304` - boss skill ID (format may differ depending on the specified **guide type**, see below).   
 `0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
 #### Guide types (skill ID ranges)
