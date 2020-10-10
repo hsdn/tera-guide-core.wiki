@@ -68,7 +68,7 @@ For entries indicating NPC skill processing, the action stage value is always in
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
 Key example:
-```
+```js
 "s-735-1000-304-0": [...]
 ```
 `s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
@@ -88,7 +88,7 @@ ES | 100-299<br>3000-3999 | Processing skills regardless to the state of rage, a
 not&nbsp;set | 100-399 | Processing skills regardless  to the state of rage.
 
 The formatting type is specified inside the main function in the guide file using the `type` property for the `guide` argument. The value is specified as the constants `SP` or `ES`, for example:
-```
+```js
 guide.type = SP;
 ```
 If no type is specified, default formatting will be applied (range 100-399).
@@ -102,7 +102,7 @@ To handle the event called by the hook when the corresponding key is found in th
 **Note:** Each array can contain no more than 30 event handling objects.
 
 Example object:
-```
+```js
 { type: "text", sub_type: "message", message: "Out", message_RU: "От него" }
 ```
 `type` - type of action to be performed (**text** - displaying the message on the screen).   
