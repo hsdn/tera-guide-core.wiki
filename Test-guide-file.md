@@ -4,7 +4,7 @@
 //
 // COMPLEX GUIDE FUNCTIONALITY TESTS
 
-// Version: 1.3a
+// Version: 1.4a
 
 // Commands usage example:
 //
@@ -150,21 +150,21 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		// Highlight
 		"spawn_hl" : [
 			// [item, angle, distance, delay, duration]
-			{ type: "spawn", func: "item", args: [MARKER_ITEM, -41, 135, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM, -25, 110, 0, 10000] },
+			{ type: "spawn", func: "item", args: [MARKER_ITEM, 41, 135, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM, 25, 110, 0, 10000] },
 			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_BLUE, 0, 100, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_PURPLE, 25, 110, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_RED, 41, 135, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_PURPLE, -25, 110, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_RED, -41, 135, 0, 10000] },
 		],
 
 		// Bonfire
 		"bonfire" : [
-			{ type: "spawn", sub_type: "bonfire", id: "normal", offset: 0, distance: 100, sub_delay: 2000 },
-			{ type: "spawn", sub_type: "bonfire", id: "fire", offset: 0, distance: 100, delay: 2000, sub_delay: 2000 },
-			{ type: "spawn", sub_type: "bonfire", id: "santa", offset: 0, distance: 100, delay: 4000, sub_delay: 2000 },
-			{ type: "spawn", sub_type: "bonfire", id: "blue", offset: 0, distance: 100, delay: 6000, sub_delay: 2000 },
-			{ type: "spawn", sub_type: "bonfire", id: "purple", offset: 0, distance: 100, delay: 8000, sub_delay: 2000 },
-			{ type: "spawn", sub_type: "bonfire", id: "sacrifice", offset: 0, distance: 100, delay: 10000, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "bonfire", id: "normal", angle: 41, distance: 135, sub_delay: 10000 },
+			{ type: "spawn", sub_type: "bonfire", id: "blue", angle: 25, distance: 110, sub_delay: 10000 },
+			{ type: "spawn", sub_type: "bonfire", id: "purple", angle: 0, distance: 100, sub_delay: 10000 },
+			{ type: "spawn", sub_type: "bonfire", id: "santa", angle: -25, distance: 110, sub_delay: 10000 },
+			{ type: "spawn", sub_type: "bonfire", id: "fire", angle: -41, distance: 135, sub_delay: 10000 },
+			{ type: "spawn", sub_type: "bonfire", id: "sacrifice", angle: 0, distance: -200, sub_delay: 10000 },
 		],
 
 		// Func
