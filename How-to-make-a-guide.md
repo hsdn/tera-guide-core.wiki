@@ -43,16 +43,6 @@ The key is a string, separated by "-" characters, in the format: `Prefix-hunting
 * `templateId` - Identifier of NPC/boss/mob.
 * `Information` - Boss HP%, skill ID, skill animation stage, etc.).
 
-Key example:
-```
-"s-735-1000-304-0": [...]
-```
-`s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
-`735` - dungeon ID (usually the same as guide ID).   
-`1000` - boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
-`304` - boss skill ID (format may differ depending on the specified guide type, see below).   
-`0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
-
 #### Key prefixes
 
 Prefix | Description
@@ -72,6 +62,16 @@ qb | Quest Balloon events.
 For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
 
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
+
+Key example:
+```
+"s-735-1000-304-0": [...]
+```
+`s` - prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
+`735` - dungeon ID (usually the same as guide ID).   
+`1000` - boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
+`304` - boss skill ID (format may differ depending on the specified guide type, see below).   
+`0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
 #### Guide types (skill ID ranges)
 
