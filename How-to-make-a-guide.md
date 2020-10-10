@@ -46,7 +46,7 @@ Key example:
 `304` - boss skill ID (format may differ depending on the specified guide type, see below).   
 `0` - stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
-### Key prefixes
+#### Key prefixes
 
 Prefix a means handle a abnormality. However in addition to this there are subtypes to abnormalities:
 
@@ -101,7 +101,7 @@ Example object:
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex figures, calling functions, playing voice, etc. The exact list of all available parameters is described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
-### Event-handling-types
+#### Event-handling-types
 
 All available types and parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
