@@ -101,6 +101,7 @@ All hooks associated with the prefix specified in the key will be added automati
 All available types and parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
 ## An example of the complete script:
+#### #### guides/9053.js
 ```js
 // Kezzel's Gorge
 //
