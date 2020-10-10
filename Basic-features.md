@@ -4,17 +4,17 @@ The default command is **guide**, but you can change this in your **index.js** f
 Toolbox(/8) | Command description
 --- | ---
 **guide** | Module on/off
-**guide&nbsp;gui** | Show module GUI
-**guide&nbsp;voice**<br>(default: on) | Text-to-speech (TTS) notices on/off, speech rate is set by command **guide `1`~`10`**
-**guide&nbsp;lNotice**<br>(default: off) | Send notices to chat channel "Notice" instead of on-screen messages on/off
-**guide&nbsp;gNotice**<br>(default: off) | Send notices to party chat channel on/off
-**guide&nbsp;`1`~`10`**<br>(default: 2) | Set TTS speech rate
-**guide&nbsp;spawnObject**<br>(default: on) | Spawn marker objects on/off
-**guide&nbsp;stream**<br>(default: off) | Streamer Mode on/off (hide all notices and objects, TTS will played)
-**guide&nbsp;dungeons** | List of all supported dungeons and its ids
-**guide&nbsp;verbose&nbsp;`id`**<br>(default: on for all) | Send notices for specified by `id` dungeon on/off
-**guide&nbsp;spawnObject&nbsp;`id`**<br>(default: on for all) | Spawn marker objects for specified by `id` dungeon on/off
-**guide&nbsp;help** | List of supported commands
+**guide&nbsp;g[ui]** | Show module GUI.
+**guide&nbsp;voice**<br>(default: on) | Text-to-speech (TTS) notices on/off, speech rate is set by command **guide `1`~`10`**.
+**guide&nbsp;lNotice**<br>(default: off) | Send notices to chat channel "Notice" instead of on-screen messages on/off.
+**guide&nbsp;gNotice**<br>(default: off) | Send notices to party chat channel on/off.
+**guide&nbsp;`1`~`10`**<br>(default: 2) | Set TTS speech rate.
+**guide&nbsp;spawnObject**<br>(default: on) | Spawn marker objects on/off.
+**guide&nbsp;stream**<br>(default: off) | Streamer Mode on/off (hide all notices and objects, TTS will played).
+**guide&nbsp;dungeons** | List of all supported dungeons and its ids.
+**guide&nbsp;verbose&nbsp;`id`**<br>(default: on for all) | Send notices for specified by `id` dungeon on/off.
+**guide&nbsp;spawnObject&nbsp;`id`**<br>(default: on for all) | Spawn marker objects for specified by `id` dungeon on/off.
+**guide&nbsp;help** | List of supported commands.
 
 ## Notices settings
 
