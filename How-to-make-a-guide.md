@@ -14,11 +14,11 @@ For making a script, a specific format is used, defined as a JavaScript object `
 
 ```js
 module.exports = (dispatch, handlers, guide, lang) => {
-   // helper functions are placed here
+	// helper functions are placed here
 
-   return {
-     // the script of the guide is placed here
-   }; 
+	return {
+		// the script of the guide is placed here
+	}; 
 };
 ```
 #### _Function arguments_
