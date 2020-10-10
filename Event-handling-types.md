@@ -60,13 +60,13 @@ Examples:
 
 It is possible to use the optional parameter **`force_gameId`** to specify a unique identifier used for despawn of an object by the **despawn** handler.
 
-Type&nbsp;`type` | Sub&nbsp;type&nbsp;`sub_type` | Add. parameter | Description
+Type&nbsp;`type` | Sub&nbsp;type&nbsp;`sub_type` | Parameter | Description
 --- | --- | ---  | --- 
 spawn | collection | No | Spawn item.
 spawn | item | No | Create an item dropped to the ground.
 spawn | build_object | No | Create an object (sign).
-spawn | bonfire | `id` | Create a bonfire. In add. parameter `id` can be specified with the following values: _normal, fire, santa, blue, purple, sacrifice_
-despawn | No | `id` | Delete the spawned item specified in add. parameter `id` (specified when creating the item in the `force_gameid` parameter).
+spawn | bonfire | `id` | Create a bonfire. In parameter `id` can be specified with the following values: _normal, fire, santa, blue, purple, sacrifice_
+despawn | No | `id` | Delete the spawned item specified in parameter `id` (specified when creating the item in the `force_gameid` parameter).
 despawn_all | No | No | Remove all spawned objects and items.
 
 It is allowed to specify additional parameters responsible for the positioning of the created objects: **`distance`** (distance in units, 1 meter = 25 units), **`offset`** (offset angle relative to NPC), **`pos`** (coordinates on the map as an object `{x:, y:, z:}`). It is not allowed to specify the **`offset`** and **`pos`** parameters together.
@@ -81,9 +81,9 @@ Examples:
 
 ### Functional object spawning methods
 
-Type&nbsp;`type` | Add. parameters | Description
+Type&nbsp;`type` | Parameters | Description
 --- | --- | ---
-spawn, spawn_func | `func`,&nbsp;`args` | Create an object or figure, the type of which is indicated in the add. parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
+spawn, spawn_func | `func`,&nbsp;`args` | Create an object or figure, the type of which is indicated in the parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
 
 Examples:
 ```
@@ -101,10 +101,10 @@ Examples:
 
 **Important!** The **marker** event type requires the mandatory **`sub_delay`** parameter to specify the display time of the placed marker. The parameter value is a number in milliseconds.
 
-Type&nbsp;`type` | Add. parameter | Description
+Type&nbsp;`type` | Parameter | Description
 --- | --- | ---
-marker | `id`&nbsp;(optional) | Place a marker on a player or NPC whose identifier is indicated in the add. parameter `id`. If no identifier is specified, the value from the **ent** variable is used for binding.
-marker_remove | `id` | Remove the placed marker by gameId, which is specified in the add. parameter `id`.
+marker | `id`&nbsp;(optional) | Place a marker on a player or NPC whose identifier is indicated in the parameter `id`. If no identifier is specified, the value from the **ent** variable is used for binding.
+marker_remove | `id` | Remove the placed marker by gameId, which is specified in the parameter `id`.
 marker_remove_all | No | Remove all placed markers (only markers placed by the script will be removed).
 
 Examples:
@@ -119,11 +119,11 @@ Examples:
 
 ### Other handlers
 
-Type&nbsp;`type`| Add. parameter | Description
+Type&nbsp;`type`| Parameter | Description
 --- | --- | ---
-func | `func` | Call the specified function in add. parameter `func` with the following arguments: <br>**ent** - entity object (event binding point),<br>**event** - current event data object,<br>**handlers** - instance of handlers class.<br><br>Is possible sending an additional arguments to the called function (to the start of the argument list) using the array `[...]` specified in the optional `args` parameter.<br><br>When a function is called by this handler, the current binding point is written to the **ent** variable, which allows using the object spawn methods inside the called function without manually binding them to the current binding point.
-event | `args` | Execute the event or chain of events specified (listed as objects) in the array `[...]` in add. the ʻargs` parameter.
-alias | `id` | Execute an existing event from the script, the identifier of which is specified in add. parameter `id`. It is not allowed to specify a custom key value as an identifier value.
+func | `func` | Call the specified function in parameter `func` with the following arguments: <br>**ent** - entity object (event binding point),<br>**event** - current event data object,<br>**handlers** - instance of handlers class.<br><br>Is possible sending an additional arguments to the called function (to the start of the argument list) using the array `[...]` specified in the optional `args` parameter.<br><br>When a function is called by this handler, the current binding point is written to the **ent** variable, which allows using the object spawn methods inside the called function without manually binding them to the current binding point.
+event | `args` | Execute the event or chain of events specified (listed as objects) in the array `[...]` in the parameter `args`.
+alias | `id` | Execute an existing event from the script, the identifier of which is specified in parameter `id`. It is not allowed to specify a custom key value as an identifier value.
 stop_timers | No | Stop all event delay timers.
 
 Examples:
