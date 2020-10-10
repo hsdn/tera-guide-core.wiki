@@ -15,7 +15,7 @@ For making a script, a specific format is used, defined as a JavaScript object `
 ```js
 /**
  * Function arguments:
- *   dispatch - instance of the Dispatch class (the module instance is available as `dispatch._mod`).
+ *   dispatch - instance of the Dispatch class (the module instance is available as dispatch._mod).
  *   handlers - instance of the Handlers class that contains all the event handler functions.
  *   guide - data object of the loaded guide.
  *   lang - language setting data object.
