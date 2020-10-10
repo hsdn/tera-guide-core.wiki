@@ -69,7 +69,7 @@ spawn | bonfire | `id` | Create a bonfire. In parameter `id` can be specified wi
 despawn | No | `id` | Delete the spawned item specified in parameter `id` (specified when creating the item in the `force_gameid` parameter).
 despawn_all | No | No | Remove all spawned items and items.
 
-It is allowed to specify additional parameters responsible for the positioning of the spawned items: **`distance`** (distance in units, 1 meter = 25 units), **`offset`** (offset angle relative to NPC), **`pos`** (coordinates on the map as an object `{ x: n, y: n, z: n }`). It is not allowed to specify the **`offset`** and **`pos`** parameters together.
+It is allowed to specify additional parameters responsible for the positioning of the spawned items: **`distance`** (distance in units, 1 meter = 25 units), **`angle`** (offset angle relative to NPC), **`pos`** (coordinates on the map as an object `{ x: n, y: n, z: n }`). It is not allowed to specify the **`distance`**/**`angle`**  and **`pos`** parameters together.
 
 Examples:
 ```
