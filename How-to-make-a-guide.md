@@ -115,6 +115,20 @@ The set of parameters is not limited to those refered in the example above. Even
 
 All available types and parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
+## Record links (aliases)
+
+In addition to the standard record format (key &ndash; array), it is possible to create records that refer to other existing records in the guide file. To do this, instead of an array of objects, in the key value, you should specify a string containing the name of another key that exists in the file.
+
+Usage example:
+```js
+"s-3034-1003-205-0": [{type: "text", sub_type: "message", message: "Wind (Kaia)" }],
+"s-3034-1004-205-0": "s-3034-1003-205-0",
+"s-3034-1005-205-0": "s-3034-1003-205-0",
+"s-3034-1006-205-0": "s-3034-1003-205-0",
+"s-3034-1007-205-0": "s-3034-1003-205-0",
+```
+A similar feature is also available using event handler type **alias**.
+
 ## Example of the complete script file
 #### #### guides/9053.js
 ```js
@@ -154,23 +168,3 @@ module.exports = (dispatch, handlers, guide, lang) => {
 	};
 };
 ```
-
-## Record links (aliases)
-
-In addition to the standard record format (key &ndash; array), it is possible to create records that refer to other existing records in the guide file. To do this, instead of an array of objects, in the key value, you should specify a string containing the name of another key that exists in the file.
-
-Usage example:
-```js
-module.exports = (dispatch, handlers, guide, lang) => {
-	return {
-		// ...
-		"s-3034-1003-205-0": [{type: "text", sub_type: "message", message: "Wind (Kaia)" }],
-		"s-3034-1004-205-0": "s-3034-1003-205-0",
-		"s-3034-1005-205-0": "s-3034-1003-205-0",
-		"s-3034-1006-205-0": "s-3034-1003-205-0",
-		"s-3034-1007-205-0": "s-3034-1003-205-0",
-		// ...
-	};
-};
-```
-A similar feature is also available using event handler type **alias**.
