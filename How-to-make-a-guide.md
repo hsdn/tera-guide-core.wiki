@@ -37,10 +37,7 @@ Each entry of the object specified in `return` is a key (property), the value of
 
 ### Array keys format
 
-The key is a string, separated by "-" characters, in the format:
-```
-Prefix-huntingZoneId-templateId-Information
-```
+The key is a string, separated by "-" characters, in the format: `Prefix-huntingZoneId-templateId-Information`
 * `Prefix` - Indicates the type of the triggered event.
 * `huntingZoneId` - Zone identifier (dungeon or location ID).
 * `templateId` - Identifier of NPC/boss/mob.
