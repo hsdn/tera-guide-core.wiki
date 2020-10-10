@@ -83,7 +83,7 @@ Examples:
 
 Type&nbsp;`type` | Parameters | Description
 --- | --- | ---
-spawn, spawn_func | `func`,&nbsp;`args` | Create an object or figure, the type of which is indicated in the parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
+spawn, spawn_func | `func`,&nbsp;`args` | Create an object or figure, the type of which is specified in the parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
 
 Examples:
 ```
@@ -103,7 +103,7 @@ Examples:
 
 Type&nbsp;`type` | Parameter | Description
 --- | --- | ---
-marker | `id`&nbsp;(optional) | Place a marker on a player or NPC whose identifier is indicated in the parameter `id`. If no identifier is specified, the value of gameId from the **ent** variable is used for binding.
+marker | `id`&nbsp;(optional) | Place a marker on a player or NPC whose identifier is specified in the parameter `id`. If no identifier is specified, the value of gameId from the **ent** variable is used for binding.
 marker_remove | `id` | Remove the placed marker by identifier, which is specified in the parameter `id`.
 marker_remove_all | No | Remove all placed markers (only markers placed by the script will be removed).
 
