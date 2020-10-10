@@ -105,4 +105,5 @@ For entries indicating NPC skill processing, the action stage value is always in
 
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
-## All available parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
+### Event-handling-types
+All available types and parameters of event processing objects described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
