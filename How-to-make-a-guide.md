@@ -72,7 +72,7 @@ Example object:
 `sub_type` - additional parameter for the **text** type (**message** is a standard message).
 `message` and` message_RU` - text messages in different languages.
 
-The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex objects, calling functions, playing voice, etc. The exact list of all available parameters is described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
+The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning figures, calling functions, playing voice, etc. The exact list of all available parameters is described [here](/hsdn/tera-guide-core/wiki/Event-handling-types).
 
 #### An example of the complete script:
 ```js
