@@ -48,8 +48,9 @@ Key example:
 
 #### Key prefixes
 
-Prefix a means handle a abnormality. However in addition to this there are subtypes to abnormalities:
-
+The prefix `s` means handle a NPC skill processing.   
+The prefix `h` means handle the health of the NPC. For example, `h-735-1000-60` means that the event will trigger at 60% health.   
+The Prefix `a` means handle a abnormality. However in addition to this there are subtypes to abnormalities:
 Subtype | Effect
 --- | ---
 m | The abnormality was applied by a mob to you.
@@ -58,8 +59,6 @@ b | The abnormality was applied to the boss.
 r | The abnormality has been removed.
 d | The abnormality has been removed from the boss.
 
-The prefix `s` means handle a NPC skill processing.   
-The prefix `h` means handle the health of the NPC. For example, `h-735-1000-60` means that the event will trigger at 60% health.   
 The prefix `ns` means handle of spawn events (executed when a boss spawns).   
 The prefix `nd` means handle of despawn events (triggered after death/wipe of the boss).   
 The prefix `dm` means handle of the Dungeon Message.   
