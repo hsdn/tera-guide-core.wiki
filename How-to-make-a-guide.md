@@ -121,7 +121,7 @@ All available types and parameters of event processing objects described [here](
 
 In addition to the standard record format (key - array), it is possible to create records that refer to other records in the file. To do this, instead of an array of objects, in the key value, you should specify a string containing the name of another key that exists in the file.
 
-Example:
+Usage example:
 ```
 "s-3034-1003-205-0": [{type: "text", sub_type: "message", message: "Wind (Kaia)", message_RU: "Wind (Kaia)!" }],
 "s-3034-1004-205-0": "s-3034-1003-205-0",
