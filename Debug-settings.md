@@ -4,20 +4,20 @@ All debug messages are output to the Toolbox (Tera-Proxy) console.
 
 Toolbox(/8) | Command description
 --- | ---
-guide&nbsp;debug&nbsp;s | Displaying information about the skills of the boss on/off.
-guide&nbsp;debug&nbsp;am | Displaying info about the abnormality applied on you by the boss on/off.
-guide&nbsp;debug&nbsp;ae | Displaying info about the abnormality applied on you by the server on/off.
-guide&nbsp;debug&nbsp;ab | Displaying info about the abnormality applied on the boss on/off.
-guide&nbsp;debug&nbsp;ar | Displaying info about removing abnormality from you on/off.
-guide&nbsp;debug&nbsp;ad | Displaying info about removing abnormality from the boss on/off.
-guide&nbsp;debug&nbsp;h | Displaying info about the health of the boss on/off.
-guide&nbsp;debug&nbsp;ns | Displaying info about the NPC spawn on/off.
-guide&nbsp;debug&nbsp;nd | Displaying info about the NPC despawn on/off.
-guide&nbsp;debug&nbsp;dm | Displaying info about the Dungeon Message on/off.
-guide&nbsp;debug&nbsp;qb | Displaying info about the Quest Balloon on/off.
-guide&nbsp;debug all | Displaying of **all** debug info (the above options are ignored) on/off.
-guide&nbsp;debug&nbsp;chat | Displaying debug info to the Proxy chat in the game on/off.
-guide&nbsp;debug&nbsp;status | Display the status of all debug mode settings.
+guide&nbsp;debug&nbsp;s | Skills of the boss on/off.
+guide&nbsp;debug&nbsp;am | Abnormality applied on you by the boss on/off.
+guide&nbsp;debug&nbsp;ae | Abnormality applied on you by the server on/off.
+guide&nbsp;debug&nbsp;ab | Abnormality applied on the boss on/off.
+guide&nbsp;debug&nbsp;ar | Removing abnormality from you on/off.
+guide&nbsp;debug&nbsp;ad | Removing abnormality from the boss on/off.
+guide&nbsp;debug&nbsp;h | Health of the boss on/off.
+guide&nbsp;debug&nbsp;ns | NPC spawn on/off.
+guide&nbsp;debug&nbsp;nd | NPC despawn on/off.
+guide&nbsp;debug&nbsp;dm | Dungeon Message on/off.
+guide&nbsp;debug&nbsp;qb | Quest Balloon on/off.
+guide&nbsp;debug all | **All** debug info (the above options are ignored) on/off.
+guide&nbsp;debug&nbsp;chat | Debug info to the Proxy chat in the game on/off.
+guide&nbsp;debug&nbsp;status | Status of all debug mode settings.
 
 ## Event handler commands
 Toolbox(/8) | Command description
