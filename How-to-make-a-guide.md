@@ -68,7 +68,7 @@ For entries indicating NPC skill processing, the action stage value is always in
 
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
-### Guide types (skill ID ranges)
+#### Guide types (skill ID ranges)
 
 There are several types of boss skill ID formatting designed to make scripting easier. For example, if you want all boss skills to take the state of his rage, you can specify the type `SP`, after which an additional number will be added at the beginning of the identifier, indicating the status of the boss. Below is a table with a description of all types.
 
@@ -83,6 +83,8 @@ The formatting type is specified inside the main function in the guide file usin
 guide.type = SP;
 ```
 If no type is specified, default formatting will be applied (range 100-399).
+
+***
 
 ### Event handling object format
 
