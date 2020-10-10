@@ -125,7 +125,7 @@ Type&nbsp;`type`| Parameter | Description
 --- | --- | ---
 func | `func` | Call the specified function in parameter `func` with the following arguments: <br>**ent** &ndash; entity object (event binding point),<br>**event** &ndash; current event data object (contains parameter: `_key` &ndash; current event key),<br>**handlers** &ndash; instance of handlers class.<br><br>Is possible sending an additional arguments to the called function (to the start of the argument list) using the array `[...]` specified in the optional `args` parameter.<br><br>When a function is called by this handler, the current binding point is written to the **ent** variable, which allows using the items spawn methods inside the called function without manually binding them to the current binding point.
 event | `args` | Execute the event or chain of events specified (listed as objects) in the array `[...]` in the parameter `args`.
-alias | `id` | Execute an existing event from the guide script, the key of which is specified in parameter `id`. It is not allowed to specify a self event key value as an value.
+alias | `id` | Execute an existing event from the guide script, the key of which is specified in parameter `id`. It is not allowed to specify a self event key value.
 stop_timers | No | Stop all event delay timers, preventing their execution. The timers specified for some types of handlers in the `sub_delay` parameter are also stopped, so after stopping the timers, all spawned items or markers will not be removed.
 
 Examples:
