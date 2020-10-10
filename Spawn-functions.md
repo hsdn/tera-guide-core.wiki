@@ -11,7 +11,7 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ "type": "spawn", "func": "item", "args": [88704, 0, 0, 0, 1000] }
+{ type: "spawn", func: "item", args: [88704, 0, 0, 0, 1000] }
 ```
 
 ### marker - Spawn a marker item (sign)
@@ -27,7 +27,7 @@ highlight | true, false | Turn on the highlight marker
 label | [String, String], null | Array of text label
 #### Example usage:
 ```js
-{ "type": "spawn", "func": "marker", "args": [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
+{ type: "spawn", func: "marker", args: [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
 ```
 
 ### point - Spawn a point
@@ -41,7 +41,7 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ "type": "spawn", "func": "point", "args": [553, 120, 250, 0, 3000] }
+{ type: "spawn", func: "point", args: [553, 120, 250, 0, 3000] }
 ```
 
 ### vector - Spawn a vector figure
@@ -57,8 +57,8 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ "type": "spawn", "func": "vector", "args": [553, 0, 0, 240, 380, 0, 2000] },
-{ "type": "spawn", "func": "vector", "args": [553, 0, 0, 120, 380, 0, 2000] }
+{ type: "spawn", func: "vector", args: [553, 0, 0, 240, 380, 0, 2000] },
+{ type: "spawn", func: "vector", args: [553, 0, 0, 120, 380, 0, 2000] }
 ```
 
 ### circle - Spawn a circle figure
@@ -75,7 +75,7 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ "type": "spawn", "func": "circle", "args": [true, 553, 0, 300, 12, 228, 0, 3000] }
+{ type: "spawn", func: "circle", args: [true, 553, 0, 300, 12, 228, 0, 3000] }
 ```
 
 ### semicircle - Spawn a Semicircle
@@ -93,8 +93,8 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ "type": "spawn", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
-{ "type": "spawn", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
+{ type: "spawn", func: "semicircle", args: [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
+{ type: "spawn", func: "semicircle", args: [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
 ```
 
 ## Parameter "target" in spawn functions
