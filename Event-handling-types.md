@@ -26,7 +26,7 @@ Example:
 
 **Important!** The required parameter **`message`** is used to specify the text of messages. Simultaneous setting of several message texts in different languages is allowed. For this, the specify keys in the **`message_LANG`** format (where `LANG` is the ISO language code) can be used, for example: `message_RU`.
 
-Type&nbsp;(type) | Sub&nbsp;type&nbsp;(sub_type) | Description
+Type&nbsp;`type` | Sub&nbsp;type&nbsp;`sub_type` | Description
 --- | --- | --- 
 text | message | Display a text message on the screen (green background).<br>![](https://i.imgur.com/JIzjhEf.png)
 text | alert | Display text message on screen (red background).<br>![](https://i.imgur.com/pIfnaUi.png)
