@@ -21,7 +21,6 @@ module.exports = (dispatch, handlers, guide, lang) => {
 	}; 
 };
 ```
-#### _Function arguments_
 `dispatch` - instance of the Dispatch class (the module instance is available as `dispatch._mod`).   
 `handlers` - instance of the Handlers class that contains all the event handler functions.   
 `guide` - data object of the loaded guide.   
