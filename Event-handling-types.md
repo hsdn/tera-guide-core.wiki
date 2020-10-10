@@ -32,7 +32,9 @@ If the handler was called from within the context of a function called with a ha
 
 ### Displaying messages
 
-**Important!** The required parameter **`message`** is used to specify the text of messages. Simultaneous setting of several message texts in different languages is allowed. For this, the specify keys in the **`message_LANG`** format (where `LANG` is the ISO language code) can be used, for example: `message_RU`.
+**Important!** The required parameter **`message`** is used to specify the text of messages.
+
+Simultaneous setting of several message texts in different languages is allowed. For this, the specify keys in the **`message_LANG`** format (where `LANG` is the ISO language code) can be used, for example: `message_RU`.
 
 Type&nbsp;`type` | Sub&nbsp;type&nbsp;`sub_type` | Description
 --- | --- | --- 
