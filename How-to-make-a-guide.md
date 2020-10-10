@@ -87,7 +87,7 @@ SP | 1000-1999<br>2000-2999<br>3000-3999 | Processing skills in a state of rage 
 ES | 100-299<br>3000-3999 | Processing skills regardless to the state of rage, as well as processing special skills.
 &mdash; | 100-399 | Processing skills regardless  to the state of rage.
 
-The formatting type is specified inside the main function in the guide file using the `type` property for the `guide` argument. The value is specified as the constants `SP` or `ES`, for example:
+The type of formatting is specified in the `type` property for argument `guide` in the guide file inside the exported anonymous function. The value is specified as the constants `SP` or `ES`, for example:
 ```js
 guide.type = SP;
 ```
