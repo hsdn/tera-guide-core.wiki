@@ -45,7 +45,7 @@ text | notification | Send a text message of the raid leader.<br>![](https://i.i
 text | speech | Play voice message.
 
 Examples:
-```
+```js
 { type: "text", sub_type: "message", message: "Standard text", message_RU: "Стандартное сообщение" },
 { type: "text", sub_type: "alert", message: "Alert text", message_RU: "Важное сообщение", delay: 2000 },
 { type: "text", sub_type: "warning", message: "Warning text", message_RU: "Предуп. сообщение", delay: 4000 },
