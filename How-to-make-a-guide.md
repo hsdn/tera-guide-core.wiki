@@ -91,7 +91,7 @@ The type of formatting is specified in the `type` property for argument `guide` 
 ```js
 guide.type = SP;
 ```
-If no type is specified, default formatting will be applied (range 100-399).
+If no type or property is specified, default formatting will be applied (range 100-399).
 
 ***
 
