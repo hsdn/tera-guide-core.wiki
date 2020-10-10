@@ -10,7 +10,9 @@ distance | Number | Offset distance relative to binding point (1 meter = 25 unit
 delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
-    { "type": "spawn", "func": "item", "args": [88704, 0, 0, 0, 1000] }
+```js
+{ "type": "spawn", "func": "item", "args": [88704, 0, 0, 0, 1000] }
+```
 
 ### marker - Spawn a marker item (sign)
 Function arguments: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
@@ -24,7 +26,9 @@ duration | Number | The lifetime of the object (before its despawn)
 highlight | true, false | Turn on the highlight marker
 label | [String, String], null | Array of text label
 #### Example usage:
-    { "type": "spawn", "func": "marker", "args": [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
+```js
+{ "type": "spawn", "func": "marker", "args": [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
+```
 
 ### point - Spawn a point
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
@@ -36,7 +40,9 @@ distance | Number | Offset distance relative to binding point (1 meter = 25 unit
 delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
-    { "type": "spawn", "func": "point", "args": [553, 120, 250, 0, 3000] }
+```js
+{ "type": "spawn", "func": "point", "args": [553, 120, 250, 0, 3000] }
+```
 
 ### vector - Spawn a vector figure
 Function arguments: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
@@ -50,8 +56,10 @@ length | Number | The length of the vector in units (1 meter = 25 units)
 delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
-    { "type": "spawn", "func": "vector", "args": [553, 0, 0, 240, 380, 0, 2000] },
-    { "type": "spawn", "func": "vector", "args": [553, 0, 0, 120, 380, 0, 2000] }
+```js
+{ "type": "spawn", "func": "vector", "args": [553, 0, 0, 240, 380, 0, 2000] },
+{ "type": "spawn", "func": "vector", "args": [553, 0, 0, 120, 380, 0, 2000] }
+```
 
 ### circle - Spawn a circle figure
 Function arguments: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
@@ -66,7 +74,9 @@ radius | Number | The radius of the circle in units (1 meter = 25 units)
 delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
-    { "type": "spawn", "func": "circle", "args": [true, 553, 0, 300, 12, 228, 0, 3000] }
+```js
+{ "type": "spawn", "func": "circle", "args": [true, 553, 0, 300, 12, 228, 0, 3000] }
+```
 
 ### semicircle - Spawn a Semicircle
 Function arguments: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
@@ -82,8 +92,10 @@ radius | Number | The radius of the circle in units (1 meter = 25 units)
 delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
-    { "type": "spawn", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
-    { "type": "spawn", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
+```js
+{ "type": "spawn", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
+{ "type": "spawn", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
+```
 
 ## Parameter "target" in spawn functions
 
