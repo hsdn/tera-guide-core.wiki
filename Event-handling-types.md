@@ -46,7 +46,9 @@ Examples:
 
 ### Built-in object spawning methods
 
-**Important!** All types of events that use this methods of spawning objects require specifying the mandatory parameter **`sub_delay`**, which specified the display time of the created object. The parameter value is a number in milliseconds.
+**Important!** All types of events that use this methods of spawning objects require specifying the mandatory parameter **`sub_delay`**, which specified the display time of the created object. The parameter value is a number in milliseconds. It is possible to use the optional **`force_gameId`** parameter to specify a unique identifier used for despawn of an object by the **despawn** handler.
+
+The value from the **ent** variable is used to bind the created object.
 
 Type&nbsp;`type` | Sub&nbsp;type&nbsp;`sub_type` | Add. parameter | Description
 --- | --- | ---  | --- 
@@ -68,6 +70,8 @@ Examples:
 ***
 
 ### Functional object spawning methods
+
+The value from the **ent** variable is used to bind the created object.
 
 Type&nbsp;`type` | Add. parameters | Description
 --- | --- | ---
