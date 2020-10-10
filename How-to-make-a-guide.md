@@ -105,8 +105,8 @@ Example object:
 ```
 { type: "text", sub_type: "message", message: "Out", message_RU: "От него" }
 ```
-`type` - type of action to be performed (**text** - displaying the message on the screen).
-`sub_type` - additional parameter for the **text** type (**message** is a standard message).
+`type` - type of action to be performed (**text** - displaying the message on the screen).   
+`sub_type` - additional parameter for the **text** type (**message** is a standard message).   
 `message` and` message_RU` - text messages in different languages.
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex figures, calling functions, playing voice, etc.
