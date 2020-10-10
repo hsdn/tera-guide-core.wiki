@@ -113,7 +113,7 @@ Examples:
 
 Type&nbsp;`type`| Add. parameter | Description
 --- | --- | ---
-func | `func` | Call the specified function in add. parameter `func` with the following arguments: <br>**ent** - the boss object entity,<br>**event** - the event entity,<br>**handlers** - the handler entity.<br><br>Is possible sending an additional arguments to the called function (to the start of the argument list) using the array `[...]` specified in the optional `args` parameter.<br><br>When a function is called by this handler, the current binding point is written to the **ent** variable, which allows using the object spawn methods inside the called function without manually binding them to the current binding point.
+func | `func` | Call the specified function in add. parameter `func` with the following arguments: <br>**ent** - entity (binding point),<br>**event** - current event data object,<br>**handlers** - instance of handlers class.<br><br>Is possible sending an additional arguments to the called function (to the start of the argument list) using the array `[...]` specified in the optional `args` parameter.<br><br>When a function is called by this handler, the current binding point is written to the **ent** variable, which allows using the object spawn methods inside the called function without manually binding them to the current binding point.
 event | `args` | Execute the event or chain of events specified (listed as objects) in the array `[...]` in add. the ʻargs` parameter.
 alias | `id` | Execute an existing event from the script, the identifier of which is specified in add. parameter `id`. It is not allowed to specify a custom key value as an identifier value.
 stop_timers | No | Stop all event delay timers.
