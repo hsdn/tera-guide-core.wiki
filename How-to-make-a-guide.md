@@ -161,10 +161,14 @@ In addition to the standard record format (key - array), it is possible to creat
 
 Usage example:
 ```
-"s-3034-1003-205-0": [{type: "text", sub_type: "message", message: "Wind (Kaia)" }],
-"s-3034-1004-205-0": "s-3034-1003-205-0",
-"s-3034-1005-205-0": "s-3034-1003-205-0",
-"s-3034-1006-205-0": "s-3034-1003-205-0",
-"s-3034-1007-205-0": "s-3034-1003-205-0",
+module.exports = (dispatch, handlers, guide, lang) => {
+	return {
+		"s-3034-1003-205-0": [{type: "text", sub_type: "message", message: "Wind (Kaia)" }],
+		"s-3034-1004-205-0": "s-3034-1003-205-0",
+		"s-3034-1005-205-0": "s-3034-1003-205-0",
+		"s-3034-1006-205-0": "s-3034-1003-205-0",
+		"s-3034-1007-205-0": "s-3034-1003-205-0",
+	};
+};
 ```
 A similar feature is also available using event handler type **alias**.
