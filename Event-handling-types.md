@@ -32,7 +32,7 @@ If the handler was called from within the context of a function called with a ha
 
 ### Text messages and Text-to-Speech
 
-**Important!** The required parameter **`message`** is used to specify the text of messages.
+**Important!** The mandatory parameter **`message`** is used to specify the text of messages.
 
 Simultaneous setting of several message texts in different languages is allowed. For this, the specify keys in the **`message_LANG`** format (where `LANG` is the ISO language code) can be used, for example: `message_RU`.
 
@@ -85,7 +85,7 @@ Examples:
 
 Type&nbsp;`type` | Parameters | Description
 --- | --- | ---
-spawn, spawn_func | `func`,&nbsp;`args` | Create an item or figure, the type of which is specified in the parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the required `args` parameter.
+spawn, spawn_func | `func`,&nbsp;`args` | Create an item or figure, the type of which is specified in the parameter `func`. More about types [read here](/hsdn/tera-guide-core/wiki/Spawn-functions). To specify an array of `[...]` properties of the created figure, use the mandatory parameter `args`.
 
 Examples:
 ```js
