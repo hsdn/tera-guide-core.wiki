@@ -127,7 +127,7 @@ Usage example:
 "s-3034-1006-205-0": "s-3034-1003-205-0",
 "s-3034-1007-205-0": "s-3034-1003-205-0",
 ```
-A similar feature is also available using event handler type **[alias](/tera-guide-core/wiki/Event-handling-types#other-handlers)**.
+A similar feature is also available using event handler type **[alias](/hsdn/tera-guide-core/wiki/Event-handling-types#other-handlers)**.
 
 ## Example of the complete script file
 #### #### guides/9053.js
