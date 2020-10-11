@@ -30,7 +30,7 @@ If the handler was called from within the context of a function called with a ha
 
 ## Available event types
 
-### Displaying messages and Text-to-Speech
+### Text messages and Text-to-Speech
 
 **Important!** The required parameter **`message`** is used to specify the text of messages.
 
