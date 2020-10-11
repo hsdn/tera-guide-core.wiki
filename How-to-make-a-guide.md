@@ -107,7 +107,7 @@ Example object:
 ```
 `type` &ndash; type of action to be performed (**text** &ndash; displaying text message on the screen).   
 `sub_type` &ndash; additional parameter for the **text** type (**message** is a standard message).   
-`message` and` message_RU` &ndash; text messages in different languages.
+`message` and` message_RU` &ndash; message texts in different languages.
 
 The set of parameters is not limited to those refered in the example above. Event objects can describe not only displaying messages on the screen, but also spawning complex figures, calling functions, playing voice, etc.
 
