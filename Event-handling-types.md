@@ -101,7 +101,7 @@ Examples:
 
 ### Placing markers on a target
 
-**Important!** The **marker** event type requires the mandatory **`sub_delay`** parameter to specify the display time of the placed marker. The parameter value is a number in milliseconds.
+**Important!** The **marker** event type requires the mandatory parameter **`sub_delay`** to specify the display time of the placed marker. The parameter value is a number in milliseconds.
 
 Type&nbsp;`type` | Parameter | Description
 --- | --- | ---
