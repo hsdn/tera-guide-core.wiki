@@ -105,7 +105,7 @@ Example object:
 ```js
 { type: "text", sub_type: "message", message: "Out", message_RU: "От него" }
 ```
-`type` &ndash; type of action to be performed (**text** &ndash; displaying the message on the screen).   
+`type` &ndash; type of action to be performed (**text** &ndash; displaying text message on the screen).   
 `sub_type` &ndash; additional parameter for the **text** type (**message** is a standard message).   
 `message` and` message_RU` &ndash; text messages in different languages.
 
