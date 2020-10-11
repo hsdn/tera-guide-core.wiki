@@ -71,7 +71,7 @@ Key example:
 ```js
 "s-735-1000-304-0": [...]
 ```
-`s` &ndash; prefix indicating the processing of the boss's skill (the necessary hook will be added when loading the guide).   
+`s` &ndash; prefix indicating the processing of the boss's skill (the hook S_ACTION_STAGE will be added when loading the guide).   
 `735` &ndash; dungeon ID (usually the same as guide ID).   
 `1000` &ndash; boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
 `304` &ndash; boss skill ID (format may differ depending on the specified **guide type**, see below).   
