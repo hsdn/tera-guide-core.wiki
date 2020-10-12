@@ -62,10 +62,11 @@ Toolbox(/8) | Command description
         "gNotice": false,
         "stream": false,
         "spawnObject": true,
-        "speaks": true,
-        "rate": [
-            2
-        ],
+        "speech": {
+            "enabled": true,
+            "rate": 2,
+            "gender": "female"
+        },
         "cc": [
             "</font><font color=\"#ffff00\">"
         ],
