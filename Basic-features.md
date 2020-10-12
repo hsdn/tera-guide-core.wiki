@@ -65,6 +65,7 @@ Toolbox(/8) | Command description
         "speech": {
             "enabled": true,
             "rate": 2,
+            "volume": 100,
             "gender": "female"
         },
         "cc": [
