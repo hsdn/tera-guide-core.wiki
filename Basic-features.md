@@ -23,6 +23,7 @@ Toolbox(/8) | Command description
 **guide&nbsp;voice**<br>(default: on) | Text-to-speech (TTS) notices on/off, speech rate is set by command **guide `1`~`10`**.
 **guide&nbsp;lNotice**<br>(default: off) | Send notices to chat channel "Notice" instead of on-screen messages on/off.
 **guide&nbsp;gNotice**<br>(default: off) | Send notices to party chat channel on/off.
+**guide&nbsp;`male`~`female`**<br>(default: female) | Set TTS speech voice gender (if available).
 **guide&nbsp;`1`~`10`**<br>(default: 2) | Set TTS speech rate.
 **guide&nbsp;spawnObject**<br>(default: on) | Spawn marker objects on/off.
 **guide&nbsp;stream**<br>(default: off) | Streamer Mode on/off (hide all notices and objects, TTS will played).
