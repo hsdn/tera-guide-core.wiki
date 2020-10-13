@@ -28,5 +28,5 @@ To check the result, you can use another script below.
 ```powershell
 Add-Type -AssemblyName System.speech; 
 $speak = New-Object System.Speech.Synthesis.SpeechSynthesizer;
-$speak.GetInstalledVoices() | Select-Object -ExpandProperty VoiceInfo | Select-Object -Property Culture, Name, Gender
+$speak.GetInstalledVoices() | Select-Object -ExpandProperty VoiceInfo | Select-Object -Property Culture,Name,Gender
 ```
