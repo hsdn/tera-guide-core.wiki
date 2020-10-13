@@ -11,7 +11,13 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ type: "spawn", func: "item", args: [88704, 0, 100, 0, 2000] }
+{ type: "spawn", func: "item", args: [
+	88704, // item
+	0,     // angle
+	100,   // distance
+	0,     // delay
+	2000   // duration 
+] }
 ```
 
 ### marker - Spawn a marker item (sign)
