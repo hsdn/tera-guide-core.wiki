@@ -33,7 +33,15 @@ highlight | true, false | Turn on the highlight marker
 label | [String, String], null | Array of text label
 #### Example usage:
 ```js
-{ type: "spawn", func: "marker", args: [false, 0, 100, 0, 2000, true, ["Test", "Marker"]] }
+{ type: "spawn", func: "marker", args: [
+	false,  // target 
+	0,      // angle
+	100,    // distance
+	0,      // delay
+	2000,   // duration
+	true,   // highlight
+	["Test", "Marker"] // label
+] }
 ```
 
 ### point - Spawn a point
@@ -47,7 +55,13 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ type: "spawn", func: "point", args: [537, 0, 100, 0, 2000] }
+{ type: "spawn", func: "point", args: [
+	537, // item
+	0,   // angle
+	100, // distance
+	0,   // delay
+	2000 // duration
+] }
 ```
 
 ### vector - Spawn a vector figure
@@ -63,7 +77,15 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ type: "spawn", func: "vector", args: [553, 0, 0, 0, 300, 0, 2000] }
+{ type: "spawn", func: "vector", args: [
+	553, // item
+	0,   // offsetAngle
+	0,   // offsetDistance
+	0,   // angle
+	300, // length
+	0,   // delay
+	2000 // duration
+] }
 ```
 
 ### circle - Spawn a circle figure
@@ -80,7 +102,16 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 2000] }
+{ type: "spawn", func: "circle", args: [
+	true, // target
+	553,  // item
+	0,    // offsetAngle
+	0,    // offsetDistance
+	12,   // interval
+	250,  // radius
+	0,    // delay
+	2000  // duration
+] }
 ```
 
 ### semicircle - Spawn a Semicircle
@@ -98,7 +129,17 @@ delay | Number | Object spawn time delay
 duration | Number | The lifetime of the object (before its despawn)
 #### Example usage:
 ```js
-{ type: "spawn", func: "semicircle", args: [-90, 90, 553, 0, 0, 18, 150, 0, 2000] }
+{ type: "spawn", func: "semicircle", args: [
+	-90, // degree1 
+	90,  // degree2
+	553, // item
+	0,   // offsetAngle
+	0,   // offsetDistance
+	18,  // interval
+	150, // radius
+	0,   // delay
+	2000 // duration
+] }
 ```
 
 ## Parameter "target" in spawn functions
