@@ -1,5 +1,4 @@
 ### settings_migrator.js
-Version: 2.01
 ```js
 "use strict";
 
@@ -66,3 +65,4 @@ module.exports = function MigrateSettings(from_ver, to_ver, settings) {
 	}
 };
 ```
+Version: 2.01
