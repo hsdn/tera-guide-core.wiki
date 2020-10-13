@@ -1,6 +1,4 @@
-If you need to add more TTS notification voices, you can install.
-
-To add a new speech language, use this guide:
+If you need to add more TTS notification voices, you can install. To add a new speech language, use this guide:
 https://support.microsoft.com/en-us/office/4c83a8d8-7486-42f7-8e46-2b0fdf753130
 
 However, even after installing a new language (voice), it may not appear in the list of available voices for the guide.
