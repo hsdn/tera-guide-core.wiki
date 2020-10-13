@@ -26,7 +26,7 @@ To check the result, you can use another script below.
 
 #### Script for displaying a list of available voices
 ```powershell
-Add-Type -AssemblyName System.speech; 
-$speak = New-Object System.Speech.Synthesis.SpeechSynthesizer;
+Add-Type -AssemblyName System.speech
+$speak = New-Object System.Speech.Synthesis.SpeechSynthesizer
 $speak.GetInstalledVoices() | Select-Object -ExpandProperty VoiceInfo | Select-Object -Property Culture,Name,Gender
 ```
