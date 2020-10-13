@@ -1,4 +1,5 @@
 ### settings_migrator.js
+Version: 2.01
 ```js
 "use strict";
 
