@@ -19,7 +19,7 @@ copy -Path $source -Destination $destinationPath2 -Recurse
 }
 ```
 
-To run this script, go to Windows search, type **Powershell**. Run the found application as Administrator (right click - "Run as Administrator").
+To run this script, go to Windows search, type **PowerShell**. Run the found application as Administrator (right click - "Run as Administrator").
 Paste the above script into the console that opens and press Return. The voices must transfer.
 
 To check the result, you can use another script below.
