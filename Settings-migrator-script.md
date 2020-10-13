@@ -37,7 +37,6 @@ const DefaultSettings = {
 };
 
 module.exports = function MigrateSettings(from_ver, to_ver, settings) {
-
 	if (from_ver === undefined) return Object.assign(Object.assign({}, DefaultSettings), settings);
 	else if (from_ver === null) return DefaultSettings;
 	else {
@@ -52,10 +51,8 @@ module.exports = function MigrateSettings(from_ver, to_ver, settings) {
 		const oldsettings = settings;
 		settings = Object.assign(DefaultSettings, {});
 
-		to_ver = Math.round(to_ver * 100) / 100;
-
-		switch (to_ver) {
-
+		switch (Math.round(to_ver * 100) / 100) {
+			// your migration routines here
 		}
 
 		for (const option in oldsettings) {
