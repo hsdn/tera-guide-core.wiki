@@ -142,7 +142,7 @@ duration | Number | The lifetime of the object (before its despawn)
 ] }
 ```
 
-## Parameter "target" in spawn functions
+## Parameter `target` in spawn functions
 
 When enabled, will use **dest** property instead of **loc** when defining an anchor point. The dest is a entity object of the boss skill taken from `S_ACTION_STAGE`. Its needed on some mechanics for more accurate binding to NPC in action (e.g. boss).
 
