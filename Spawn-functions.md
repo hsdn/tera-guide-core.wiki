@@ -4,11 +4,11 @@ All functions are described in the `Spawn` class in the file *lib/spawn.js*.
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
-item | Number | Item identifier of the spawned item, see https://teralore.com/en/items/
-angle | Number | Offset angle relative to binding point (e.g. boss)
-distance | Number | Offset distance relative to binding point (1 meter = 25 units)
-delay | Number | Object spawn time delay
-duration | Number | The lifetime of the object (before its despawn)
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/items/.
+angle | Number | Offset angle relative to binding point (e.g. boss).
+distance | Number | Offset distance relative to binding point (1 meter = 25 units).
+delay | Number | Item spawn time delay.
+duration | Number | The lifetime of the item (before its despawn).
 #### Example usage:
 ```js
 { type: "spawn", func: "item", args: [
@@ -24,13 +24,13 @@ duration | Number | The lifetime of the object (before its despawn)
 Function arguments: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
 Argument | Value | Usage
 --- | --- | --- 
-target | true, false | Using **dest** instead of **loc** when defining an anchor point
-angle | Number | Offset angle relative to binding point (e.g. boss)
-distance | Number | Offset distance relative to binding point (1 meter = 25 units)
-delay | Number | Object spawn time delay
-duration | Number | The lifetime of the object (before its despawn)
-highlight | true, false | Turn on the highlight marker
-label | [String, String], null | Array of text label
+target | true, false | Using **dest** instead of **loc** when defining an binding point.
+angle | Number | Offset angle relative to binding point (e.g. boss).
+distance | Number | Offset distance relative to binding point (1 meter = 25 units).
+delay | Number | Item spawn time delay.
+duration | Number | The lifetime of the item (before its despawn).
+highlight | true, false | Turn on the highlight marker.
+label | [String, String], null | Array of text label.
 #### Example usage:
 ```js
 { type: "spawn", func: "marker", args: [
@@ -48,11 +48,11 @@ label | [String, String], null | Array of text label
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
-item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
-angle | Number | Offset angle relative to binding point (e.g. boss)
-distance | Number | Offset distance relative to binding point (1 meter = 25 units)
-delay | Number | Object spawn time delay
-duration | Number | The lifetime of the object (before its despawn)
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
+angle | Number | Offset angle relative to binding point (e.g. boss).
+distance | Number | Offset distance relative to binding point (1 meter = 25 units).
+delay | Number | Item spawn time delay.
+duration | Number | The lifetime of the item (before its despawn).
 #### Example usage:
 ```js
 { type: "spawn", func: "point", args: [
@@ -68,13 +68,13 @@ duration | Number | The lifetime of the object (before its despawn)
 Function arguments: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
-item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
-offsetAngle | Number | Offset angle relative to binding point (e.g. boss)
-offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units)
-angle | Number | Angle of the vector direction
-length | Number | The length of the vector in units (1 meter = 25 units)
-delay | Number | Object spawn time delay
-duration | Number | The lifetime of the object (before its despawn)
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
+offsetAngle | Number | Offset angle relative to binding point (e.g. boss).
+offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units).
+angle | Number | Angle of the vector direction.
+length | Number | The length of the vector in units (1 meter = 25 units).
+delay | Number | Item spawn time delay.
+duration | Number | The lifetime of the item (before its despawn).
 #### Example usage:
 ```js
 { type: "spawn", func: "vector", args: [
@@ -92,14 +92,14 @@ duration | Number | The lifetime of the object (before its despawn)
 Function arguments: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
-target | true, false | Using **dest** instead of **loc** when defining an anchor point
-item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
-offsetAngle | Number | Offset angle relative to binding point (e.g. boss)
-offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units)
-interval | Number | The factor of the multiplicity of objects in a circle (less value - more objects)
-radius | Number | The radius of the circle in units (1 meter = 25 units)
-delay | Number | Object spawn time delay
-duration | Number | The lifetime of the object (before its despawn)
+target | true, false | Using **dest** instead of **loc** when defining an binding point.
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
+offsetAngle | Number | Offset angle relative to binding point (e.g. boss).
+offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units).
+interval | Number | The factor of the multiplicity of items in a circle (less value &ndash; more items).
+radius | Number | The radius of the circle in units (1 meter = 25 units).
+delay | Number | Item spawn time delay.
+duration | Number | The lifetime of the item (before its despawn).
 #### Example usage:
 ```js
 { type: "spawn", func: "circle", args: [
@@ -118,15 +118,15 @@ duration | Number | The lifetime of the object (before its despawn)
 Function arguments: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
-degree1 | Number | Degree of the first half of the semicircle (negative values allowed)
-degree2 | Number | Degree of the second half of the semicircle (negative values allowed)
-item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/
-offsetAngle | Number | Offset angle relative to binding point (e.g. boss)
-offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units)
-interval | Number | The factor of the multiplicity of objects in a circle (less value - more objects)
-radius | Number | The radius of the circle in units (1 meter = 25 units)
-delay | Number | Object spawn time delay
-duration | Number | The lifetime of the object (before its despawn)
+degree1 | Number | Degree of the first half of the semicircle (negative values allowed).
+degree2 | Number | Degree of the second half of the semicircle (negative values allowed).
+item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
+offsetAngle | Number | Offset angle relative to binding point (e.g. boss).
+offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units).
+interval | Number | The factor of the multiplicity of items in a semicircle (less value &ndash; more items).
+radius | Number | The radius of the circle in units (1 meter = 25 units).
+delay | Number | Item spawn time delay.
+duration | Number | The lifetime of the item (before its despawn).
 #### Example usage:
 ```js
 { type: "spawn", func: "semicircle", args: [
@@ -148,7 +148,7 @@ When enabled, will use **dest** property instead of **loc** when defining an anc
 
 Best practice is to use **dest** for items attached to the boss action stage, and use **loc** for items when the boss is standing (AoEs, donuts, waves, etc.).
 
-## Basic marker objects
+## Basic marker items
 id | Name
 -- | --
 553 | Cyasma Cylinder
@@ -161,7 +161,7 @@ id | Name
 
 ![](http://dev.hsdn.org/git/items.png)
 
-## Highlight marker objects
+## Highlight marker items
 id | Name | Lighting
 -- | -- | --
 89542 | Annihilation Disc | Blue pillar of light
