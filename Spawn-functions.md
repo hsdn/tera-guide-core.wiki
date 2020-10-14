@@ -1,6 +1,6 @@
 All functions are described in the `Spawn` class in the file *lib/spawn.js*.
 
-### item - Spawn item (dropped to the ground)
+### `item` &ndash; Spawn item (dropped to the ground)
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
@@ -20,7 +20,7 @@ duration | Number | The lifetime of the item (before its despawn).
 ] }
 ```
 
-### marker - Spawn a marker item (sign)
+### `marker` &ndash; Spawn a marker item (sign)
 Function arguments: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
 Argument | Value | Usage
 --- | --- | --- 
@@ -44,7 +44,7 @@ label | [String, String], null | Array of text label.
 ] }
 ```
 
-### point - Spawn a point
+### `point` &ndash; Spawn a point
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
@@ -64,7 +64,7 @@ duration | Number | The lifetime of the item (before its despawn).
 ] }
 ```
 
-### vector - Spawn a vector figure
+### `vector` &ndash; Spawn a vector figure
 Function arguments: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
@@ -88,7 +88,7 @@ duration | Number | The lifetime of the item (before its despawn).
 ] }
 ```
 
-### circle - Spawn a circle figure
+### `circle` &ndash; Spawn a circle figure
 Function arguments: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
@@ -114,7 +114,7 @@ duration | Number | The lifetime of the item (before its despawn).
 ] }
 ```
 
-### semicircle - Spawn a Semicircle
+### `semicircle` &ndash; Spawn a Semicircle
 Function arguments: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
