@@ -162,12 +162,12 @@ id | Name
 ![](http://dev.hsdn.org/git/items.png)
 
 ## Highlight marker items
-id | Name | Lighting
--- | -- | --
-89542 | Annihilation Disc | Blue pillar of light
-89543 | Annihilation Disc | Violet pillar of light
-206960 | Zenobia's Breeze Crate | Red pillar of light
-110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name)
-88704 | Velika Banquet Coin | High pillar of light
+id | Name | Lighting | Constant (spawn)
+-- | -- | -- | --
+89542 | Annihilation Disc | Blue pillar of light | `HIGHLIGHT_ITEM_BLUE`
+89543 | Annihilation Disc | Purple pillar of light | `HIGHLIGHT_ITEM_PURPLE`
+206960 | Zenobia's Breeze Crate | Red pillar of light | `HIGHLIGHT_ITEM_RED`
+110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name) | `HIGHLIGHT_ITEM`
+88704 | Velika Banquet Coin | High pillar of light | `MARKER_ITEM`
 
 ![](http://dev.hsdn.org/git/items_markers4.png?01)
