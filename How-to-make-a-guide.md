@@ -77,6 +77,20 @@ Key example:
 `304` &ndash; boss skill ID (format may differ depending on the specified **guide type**, see below).   
 `0` &ndash; stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
+#### Global Keys
+
+There are also special keys that describe the handling of individual (global) player-related events. These keys are shown in the table below.
+
+Key | Description
+--- | ---
+death | Death of the player.
+resurrect | Resurrection of the player.
+
+Usage example:
+```js
+"death ": [...]
+```
+
 #### Guide types (skill ID ranges)
 
 There are several types of boss skill ID formatting designed to make scripting easier. For example, if you want all boss skills to take the state of his rage, you can specify the type `SP`, after which an additional number will be added at the beginning of the identifier, indicating the status of the boss. Below is a table with a description of all types.
