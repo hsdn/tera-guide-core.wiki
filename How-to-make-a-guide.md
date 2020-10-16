@@ -144,7 +144,7 @@ Usage example:
 A similar feature is also available using event handler type **[alias](/hsdn/tera-guide-core/wiki/Event-handling-types#other-handlers)**.
 
 ## Example of the complete script file
-#### #### guides/9053.js
+#### guides/9053.js
 ```js
 // Kezzel's Gorge
 //
