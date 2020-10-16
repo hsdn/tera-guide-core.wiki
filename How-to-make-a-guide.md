@@ -83,12 +83,12 @@ There are also special keys that describe the handling of individual (global) pl
 
 Key | Description
 --- | ---
-death | Death of the player.
+die | Death of the player.
 resurrect | Resurrection of the player.
 
 Usage example:
 ```js
-"death ": [...]
+"die": [...]
 ```
 
 #### Guide types (skill ID ranges)
