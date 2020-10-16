@@ -77,7 +77,7 @@ Key example:
 `304` &ndash; boss skill ID (format may differ depending on the specified **guide type**, see below).   
 `0` &ndash; stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
 
-#### Global Keys
+#### Global keys
 
 There are also special keys that describe the handling of individual (global) player-related events. These keys are shown in the table below.
 
