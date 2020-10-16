@@ -69,6 +69,12 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 	return {
 
+		/** GAME EVENTS **/
+
+		"die": [{ type: "text", sub_type: "message", message: "Death", message_RU: "Смерть" }],
+		"resurrect": [{ type: "text", sub_type: "message", message: "Resurrect", message_RU: "Воскрешение" }],
+
+
 		/** TEST FUNC EVENTS **/
 
 		"func" : [
