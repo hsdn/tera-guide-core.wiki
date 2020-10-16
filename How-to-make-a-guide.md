@@ -39,7 +39,7 @@ The **key** and **event handling object** formats are described below.
 
 ***
 
-### Array keys format
+### Keys format
 
 The key is a string, separated by "-" characters, in the format: `Prefix-huntingZoneId-templateId-Information`
 * Prefix &ndash; Indicates the type of the triggered event.
