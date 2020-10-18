@@ -13,6 +13,8 @@ Example:
 
 ## Events filtering
 
+### Filtering by character class
+
 To bind a specific event to the required playable character class, the optional parameter **`class_position`** is used, in the value of which the following words are allowed: _tank, dps, heal, priest, mystic, lancer_.
 
 If this parameter is specified, the event will be executed only for the specified game class of the player.   
@@ -22,6 +24,23 @@ Example:
 ```js
 { type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: "heal" },
 { type: "text", sub_type: "message", message: "Dodge", message_RU: "Эвейд", class_position: ["tank", "dps"] }
+```
+
+### Filtering by condition
+
+It is also possible to filter the execution of events by the value of the called function. To do this, use the optional parameter **`filter_func`**, the value of which indicates the name of the function (an anonymous function can be specified).
+
+When the event is called, the specified function will be called, and if it returns **true**, the event will be executed, otherwise the event will not be executed.
+
+Example:
+```js
+"ae-0-0-30231000": [{ type: "func", func: () => { debuff = 1; } }],
+"ae-0-0-30231001": [{ type: "func", func: () => { debuff = 2; } }],
+
+"s-3023-1000-3119-0": [
+	{ type: "text", sub_type: "message", message: "OUT", filter_func: () => { return debuff === 1 } },
+	{ type: "text", sub_type: "message", message: "IN", filter_func: () => { return debuff === 2 } }
+],
 ```
 
 ## Entity object (binding point)
