@@ -4,6 +4,7 @@ All debug messages are output to the Toolbox (Tera-Proxy) console.
 
 Toolbox(/8) | Command description
 --- | ---
+guide&nbsp;debug&nbsp;g[ui] | Debug settings GUI.
 guide&nbsp;debug&nbsp;s | Skills of the boss on/off.
 guide&nbsp;debug&nbsp;am | Abnormality applied on you by the boss on/off.
 guide&nbsp;debug&nbsp;ae | Abnormality applied on you by the server on/off.
