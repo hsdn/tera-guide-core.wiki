@@ -32,6 +32,10 @@ It is also possible to filter the execution of events by the value of the called
 
 When the event is called, the specified function will be called, and if it returns **true**, the event will be executed, otherwise the event will not be executed.
 
+The following arguments will be passed to the called function:
+* **ent** &ndash; current entity object.
+* **event** &ndash; current event data object (contains parameter: `_key` &ndash; current event key).
+
 Example:
 ```js
 let debuff = null;
