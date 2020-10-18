@@ -23,7 +23,6 @@ guide&nbsp;debug&nbsp;status | Status of all debug mode settings.
 ## Event handler commands
 Toolbox(/8) | Command description
 --- | ---
-guide&nbsp;event&nbsp;g[ui] | Event settings GUI.
 guide&nbsp;event&nbsp;[s]tatus | Get information about current loaded guide (ID, events, hooks, etc.).
 guide&nbsp;event&nbsp;[l]oad&nbsp;`zone` | Load the guide specified in the `zone` parameter (specifies the dungeon ID from the list of supported). All hooks associated with the guide will be added on load. The **test** value can be specified to read the guide from the **guides/test.js** file ([example file](/hsdn/tera-guide-core/wiki/Test-guide-file)).
 guide&nbsp;event&nbsp;[r]eload | Reload the configuration and hooks of the currently loaded guide.
