@@ -15,11 +15,13 @@ Example:
 
 To bind a specific event to the required playable character class, the optional parameter **`class_position`** is used, in the value of which the following words are allowed: _tank, dps, heal, priest, mystic, lancer_.
 
-If this parameter is specified, the event will be executed only for the specified game class of the player.
+If this parameter is specified, the event will be executed only for the specified game class of the player.   
+Also is allowed to specify several values for one event using the array `[...]`.
 
 Example:
 ```js
-{ type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: "heal" }
+{ type: "text", sub_type: "message", message: "Dodge", message_RU: "Эвейд", class_position: "dps" },
+{ type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: ["mystic", "priest"] }
 ```
 
 ## Entity object (binding point)
