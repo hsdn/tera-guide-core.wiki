@@ -28,7 +28,7 @@ Example:
 
 ### Filtering by condition
 
-It is also possible to filter the execution of events by the value of the called function. To do this, use the optional parameter **`filter_func`**, the value of which indicates the name of the function (an anonymous function can be specified).
+It is also possible to filter the execution of events by the value of the called function. To do this, use the optional parameter **`check_func`**, the value of which indicates the name of the function (an anonymous function can be specified).
 
 When the event is called, the specified function will be called, and if it returns **true**, the event will be executed, otherwise the event will not be executed.
 
@@ -38,8 +38,8 @@ Example:
 "ae-0-0-30231001": [{ type: "func", func: () => { debuff = 2; } }],
 
 "s-3023-1000-3119-0": [
-	{ type: "text", sub_type: "message", message: "OUT", filter_func: () => { return debuff === 1 } },
-	{ type: "text", sub_type: "message", message: "IN", filter_func: () => { return debuff === 2 } }
+	{ type: "text", sub_type: "message", message: "OUT", check_func: () => { return debuff === 1 } },
+	{ type: "text", sub_type: "message", message: "IN", check_func: () => { return debuff === 2 } }
 ],
 ```
 
