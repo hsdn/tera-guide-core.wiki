@@ -28,7 +28,7 @@ Example:
 
 ### Filtering by condition
 
-It is also possible to filter the execution of events by the value of the called function. To do this, use the optional parameter **`check_func`**, the value of which indicates the name of the function (an anonymous function can be specified).
+Also possible to filter the execution of events by the value of the called function. To do this, use the optional parameter **`check_func`**, the value of which indicates the name of the function (an anonymous function can be specified).
 
 When the event is called, the specified function will be called, and if it returns **true**, the event will be executed, otherwise the event will not be executed.
 
