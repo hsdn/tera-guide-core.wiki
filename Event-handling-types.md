@@ -2,6 +2,12 @@ Several types of event handling are available, allowing you to specify certain a
 
 Read more about event handling [here](https://github.com/hsdn/tera-guide-core/wiki/How-to-make-a-guide).
 
+## Entity object (binding point)
+
+A special object containing the entity of data about the NPC or player placed on the map. The entity is used for bind to coordinates of the boss, NPC, animation, etc. The definition and transfer of this entity to the spawn function occurs automatically when the event handler is called.
+
+If the handler was called from within the context of a function called with a handler of type **func**, entity transfer occurs automatically by writing and reading the **ent** variable (which is not required in the arguments).
+
 ## Delay events
 
 There is a possibility of specifying a time pause, allowing to delay the execution of an event. Setting the delay is possible  **for any type** of event, for this the optional parameter **`delay`** is set, the value of which is a number in milliseconds.
@@ -50,12 +56,6 @@ return {
 	],
 };
 ```
-
-## Entity object (binding point)
-
-A special object containing the entity of data about the NPC or player placed on the map. The entity is used for bind to coordinates of the boss, NPC, animation, etc. The definition and transfer of this entity to the spawn function occurs automatically when the event handler is called.
-
-If the handler was called from within the context of a function called with a handler of type **func**, entity transfer occurs automatically by writing and reading the **ent** variable (which is not required in the arguments).
 
 ## Available event types
 
