@@ -20,8 +20,8 @@ Also is allowed to specify several values for one event using the array `[...]`.
 
 Example:
 ```js
-{ type: "text", sub_type: "message", message: "Dodge", message_RU: "Эвейд", class_position: "dps" },
-{ type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: ["mystic", "priest"] }
+{ type: "text", sub_type: "message", message: "Clense", message_RU: "Клинс", class_position: "heal" },
+{ type: "text", sub_type: "message", message: "Dodge", message_RU: "Эвейд", class_position: ["tank", "dps"] }
 ```
 
 ## Entity object (binding point)
