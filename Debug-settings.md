@@ -37,3 +37,7 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Display a text message in the chat o
     /8 guide event trigger "s-3026-1000-2153-0"
     /8 guide event text '{"sub_type":"message","message":"My Message"}'
     /8 guide event spawn '{"sub_type":"item","id":"88704","sub_delay":"999999"}'
+
+### GUI preview
+
+![](https://i.imgur.com/zrMlDJp.png)
