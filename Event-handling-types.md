@@ -19,7 +19,7 @@ Example:
 
 ## Events filtering
 
-**Important!** Checking all filtering methods occurs only after the event delay specified by the optional parameter `delay` has been processed. If this parameter is not specified or is equal to zero &ndash; filtering methods are checked instantly.
+**Important!** Checking all filtering methods occurs only after the event delay specified by the optional parameter **`delay`** has been processed. If this parameter is not specified or is equal to zero &ndash; filtering methods are checked instantly.
 
 ### Filtering by character class
 
