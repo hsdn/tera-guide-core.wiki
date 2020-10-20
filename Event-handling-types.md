@@ -19,6 +19,8 @@ Example:
 
 ## Events filtering
 
+**Important!** Checking all filtering methods occurs only after the event delay specified by the optional parameter `delay` has been processed. If this parameter is not specified or is equal to zero &ndash; filtering methods are checked instantly.
+
 ### Filtering by character class
 
 To bind a specific event to the required playable character class, the optional parameter **`class_position`** is used, in the value of which the following words are allowed: _tank, dps, heal, priest, mystic, lancer_.
