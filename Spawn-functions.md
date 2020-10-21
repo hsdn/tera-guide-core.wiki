@@ -96,7 +96,7 @@ target | true, false | Using **dest** instead of **loc** when defining an bindin
 item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
 offsetAngle | Number | Offset angle relative to binding point (e.g. boss).
 offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units).
-interval | Number | The factor of the multiplicity of items in a circle (less value &ndash; more items).
+interval | Number | The factor of the multiplicity of items in a circle (less value &ndash; more items). If **null** is specified, it will be calculated automatically.
 radius | Number | The radius of the circle in units (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
@@ -107,7 +107,7 @@ duration | Number | The lifetime of the item (before its despawn).
 	553,  // item
 	0,    // offsetAngle
 	0,    // offsetDistance
-	12,   // interval
+	null, // interval
 	250,  // radius
 	0,    // delay
 	2000  // duration
@@ -123,22 +123,22 @@ degree2 | Number | Degree of the second half of the semicircle (negative values 
 item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
 offsetAngle | Number | Offset angle relative to binding point (e.g. boss).
 offsetDistance | Number | Offset distance relative to binding point (1 meter = 25 units).
-interval | Number | The factor of the multiplicity of items in a semicircle (less value &ndash; more items).
+interval | Number | The factor of the multiplicity of items in a semicircle (less value &ndash; more items). If **null** is specified, it will be calculated automatically.
 radius | Number | The radius of the circle in units (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
 #### Example usage:
 ```js
 { type: "spawn", func: "semicircle", args: [
-	-90, // degree1 
-	90,  // degree2
-	553, // item
-	0,   // offsetAngle
-	0,   // offsetDistance
-	18,  // interval
-	150, // radius
-	0,   // delay
-	2000 // duration
+	-90,  // degree1 
+	90,   // degree2
+	553,  // item
+	0,    // offsetAngle
+	0,    // offsetDistance
+	null, // interval
+	150,  // radius
+	0,    // delay
+	2000  // duration
 ] }
 ```
 
