@@ -49,12 +49,12 @@ Example:
 let debuff = null;
 
 return {
-	"ae-0-0-30231000": [{ type: "func", func: () => { debuff = 1; } }],
-	"ae-0-0-30231001": [{ type: "func", func: () => { debuff = 2; } }],
+	"ae-0-0-30231000": [{ type: "func", func: () => debuff = 1 }],
+	"ae-0-0-30231001": [{ type: "func", func: () => debuff = 2 }],
 
 	"s-3023-1000-3119-0": [
-		{ type: "text", sub_type: "message", message: "OUT", check_func: () => { return debuff === 1; } },
-		{ type: "text", sub_type: "message", message: "IN", check_func: () => { return debuff === 2; } }
+		{ type: "text", sub_type: "message", message: "OUT", check_func: () => debuff === 1 },
+		{ type: "text", sub_type: "message", message: "IN", check_func: () => debuff === 2 }
 	],
 };
 ```
