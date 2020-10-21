@@ -4,7 +4,7 @@
 //
 // COMPLEX GUIDE FUNCTIONALITY TESTS
 
-// Version: 1.5
+// Version: 1.6
 
 // Commands usage example:
 //
@@ -15,7 +15,7 @@
 module.exports = (dispatch, handlers, guide, lang) => {
 
 	// Test Spawn library import
-	const { 
+	const {
 		MARKER_ITEM,
 		HIGHLIGHT_ITEM,
 		HIGHLIGHT_ITEM_BLUE,
@@ -31,6 +31,8 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 	// Func test event
 	function func_event(arg, ent, event) {
+		console.log(handlers, guide, lang);
+
 		if (typeof arg === "string")
 			handlers.text({ sub_type: "message", message: `Call with arg: ${arg}`, message_RU: `Вызов с аргументом: ${arg}` });
 		else
@@ -44,7 +46,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 	// Spawn test event
 	function spawn_event(ent, event) {
-		handlers.spawn({ func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 2000] });
+		handlers.spawn({ func: "circle", args: [true, 553, 0, 0, null, 250, 0, 2000] });
 	}
 
 	// Marker test event
@@ -61,8 +63,8 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		// Event handler
 		handlers.event([
 			{ type: "text", sub_type: "message", message: "Event handler", message_RU: "Обработчик event" },
-			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 2000] },
-			{ type: "marker", color: "blue", delay: 0, sub_delay: 5000 },
+			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, null, 250, 0, 2000] },
+			{ type: "marker", color: "blue", delay: 0, sub_delay: 5000 }
 		]);
 	}
 
@@ -80,7 +82,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 		"func": [
 			{ type: "func", func: func_event, args: ["My Argument"] },
-			{ type: "func", func: func_event, delay: 3000 },
+			{ type: "func", func: func_event, delay: 3000 }
 		],
 
 
@@ -88,27 +90,27 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 		// Just call events in the function
 		"event": [
-			{ type: "func", func: test_event },
+			{ type: "func", func: test_event }
 		],
 
 		// Call list of events directly
 		"event_list": [
 			{ type: "event", args: [
 				{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" },
-				{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 2000] },
+				{ type: "spawn", func: "circle", args: [true, 553, 0, 0, null, 250, 0, 2000] }
 			]
-			},
+			}
 		],
 
 		// You are crazy??!
 		"event_crazy": [
 			{ type: "event", args: [
 				{ type: "event", args: [
-					{ type: "func", func: test_event },
+					{ type: "func", func: test_event }
 				]
-				},
+				}
 			]
-			},
+			}
 		],
 
 
@@ -119,7 +121,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "text", sub_type: "message", message: "Standard text", message_RU: "Стандартное сообщение" },
 			{ type: "text", sub_type: "alert", message: "Alert text", message_RU: "Важное сообщение", delay: 2000 },
 			{ type: "text", sub_type: "warning", message: "Warning text", message_RU: "Предупреждающее сообщение", delay: 4000 },
-			{ type: "text", sub_type: "notification", message: "Notification text", message_RU: "Уведомление", delay: 6000 },
+			{ type: "text", sub_type: "notification", message: "Notification text", message_RU: "Уведомление", delay: 6000 }
 		],
 
 		// Func
@@ -145,13 +147,13 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "spawn", func: "vector", args: [553, 0, 0, 0, 300, 6000, 2000] },
 
 			// Circle [target, item, offsetAngle, offsetDistance, interval, radius, delay, duration]
-			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 8000, 2000] },
+			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, null, 250, 8000, 2000] },
 
 			// Semicircle [degree1, degree2, item, offsetAngle, offsetDistance, interval, radius, delay, duration]
-			{ type: "spawn", func: "semicircle", args: [-90, 90, 553, 0, 0, 18, 150, 10000, 2000] },
+			{ type: "spawn", func: "semicircle", args: [-90, 90, 553, 0, 0, null, 150, 10000, 2000] },
 
 			// Native spawn
-			{ type: "spawn", sub_type: "item", id: 206960, offset: 0, distance: 100, delay: 12000, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "item", id: 206960, offset: 0, distance: 100, delay: 12000, sub_delay: 2000 }
 		],
 
 		// Highlight
@@ -161,7 +163,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM, 25, 110, 0, 10000] },
 			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_BLUE, 0, 100, 0, 10000] },
 			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_PURPLE, -25, 110, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_RED, -41, 135, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_RED, -41, 135, 0, 10000] }
 		],
 
 		// Bonfire
@@ -171,7 +173,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "spawn", sub_type: "bonfire", id: "purple", angle: 0, distance: 100, sub_delay: 10000 },
 			{ type: "spawn", sub_type: "bonfire", id: "santa", angle: -25, distance: 110, sub_delay: 10000 },
 			{ type: "spawn", sub_type: "bonfire", id: "fire", angle: -41, distance: 135, sub_delay: 10000 },
-			{ type: "spawn", sub_type: "bonfire", id: "sacrifice", angle: 0, distance: -200, sub_delay: 10000 },
+			{ type: "spawn", sub_type: "bonfire", id: "sacrifice", angle: 0, distance: -200, sub_delay: 10000 }
 		],
 
 		// Func
@@ -190,7 +192,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "marker", color: "blue", delay: 4000, sub_delay: 50000 }, // long duration
 
 			// Remove marker
-			{ type: "marker_remove", delay: 6000 },
+			{ type: "marker_remove", delay: 6000 }
 		],
 
 		// Func
@@ -206,19 +208,19 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "text", sub_type: "notification", message: "Type despawn_all for despawn", message_RU: "Введите despawn_all для деспауна" },
 
 			// Spawn a cicrle with 5 sec duration
-			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 5000] },
+			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, null, 250, 0, 5000] },
 
 			// Stop all timers (clears all despawn events)
 			{ type: "stop_timers", delay: 1000 },
 
 			// This will never start, because the timers for its delay were cleared in the "stop_timers" event
 			// But it will start if set the delay more that 2000 in "stop_timers" event
-			{ type: "despawn_all", delay: 2000 },
+			{ type: "despawn_all", delay: 2000 }
 		],
 
 		// Toggle this to despawn spawned circle without its despawn event
 		"despawn_all": [
-			{ type: "despawn_all" },
+			{ type: "despawn_all" }
 		],
 
 
@@ -230,7 +232,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 			{ type: "alias", id: "text" },
 
 			// Call event of the entry key "spawn"
-			{ type: "alias", id: "spawn", delay: 8000 },
+			{ type: "alias", id: "spawn", delay: 8000 }
 		],
 
 		// Short alias
@@ -239,23 +241,23 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		// Alias error
 		"alias_error": [
 			// This is gets a error
-			{ type: "alias", id: "alias_error" },
+			{ type: "alias", id: "alias_error" }
 		],
 
 
 		/** CONDITION FILTERS **/
 
 		// Set test variable to true
-		"cond_true": [{ type: "func", func: () => { condition = true; } }],
+		"cond_true": [{ type: "func", func: () => condition = true }],
 
 		// Set test variable to false
-		"cond_false": [{ type: "func", func: () => { condition = false; } }],
+		"cond_false": [{ type: "func", func: () => condition = false }],
 
 		// Filter event by test variable
 		"cond_test": [
-			{ type: "text", sub_type: "message", message: "True", message_RU: "Истина", check_func: () => { return condition === true } },
-			{ type: "text", sub_type: "message", message: "False", message_RU: "Ложь", check_func: () => { return condition === false } },
-		],
+			{ type: "text", sub_type: "message", message: "True", message_RU: "Истина", check_func: () => condition === true },
+			{ type: "text", sub_type: "message", message: "False", message_RU: "Ложь", check_func: () => condition === false }
+		]
 
 	};
 };
