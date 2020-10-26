@@ -127,7 +127,7 @@ Examples:
 
 Type&nbsp;`type` | Parameter | Description
 --- | --- | ---
-marker, marker_add | `id`&nbsp;(optional) | Place a marker on a player or NPC whose identifier is specified in the parameter `id`. If no identifier is specified, the value of gameId from the **ent** variable is used for binding.
+marker, marker_add | `id`&nbsp;(optional if **ent** used) | Place a marker on a player or NPC whose identifier is specified in the parameter `id`. If no identifier is specified, the value of gameId from the **ent** variable is used for binding.
 marker_remove | `id` | Remove the placed marker by identifier, which is specified in the parameter `id`.
 marker_remove_all | No | Remove all placed markers (only markers placed by the script will be removed).
 
