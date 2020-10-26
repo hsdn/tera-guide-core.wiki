@@ -86,7 +86,7 @@ It is possible to use the optional parameter **`force_gameId`** to specify a uni
 
 Type&nbsp;`type` | Subtype&nbsp;`sub_type` | Parameter | Description
 --- | --- | ---  | --- 
-spawn | collection | No | Spawn item.
+spawn | collection | No | Spawn item. Allowed to specify an optional parameter `tag` used in the **despawn_all** handler.
 spawn | item | No | Create an item dropped to the ground. Allowed to specify an optional parameter `tag` used in the **despawn_all** handler.
 spawn | build_object | No | Create an object (sign). Allowed to specify an optional parameter `tag` used in the **despawn_all** handler.
 spawn | bonfire | `id` | Create a bonfire. In parameter `id` can be specified with the following values: _normal, fire, santa, blue, purple, sacrifice_. Allowed to specify an optional parameter `tag` used in the **despawn_all** handler.
