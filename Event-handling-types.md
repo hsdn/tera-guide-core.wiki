@@ -87,11 +87,11 @@ It is possible to use the optional parameter **`force_gameId`** to specify a uni
 Type&nbsp;`type` | Subtype&nbsp;`sub_type` | Parameter | Description
 --- | --- | ---  | --- 
 spawn | collection | No | Spawn item.
-spawn | item | No | Create an item dropped to the ground.
-spawn | build_object | No | Create an object (sign).
-spawn | bonfire | `id` | Create a bonfire. In parameter `id` can be specified with the following values: _normal, fire, santa, blue, purple, sacrifice_
-despawn | No | `id` | Delete the spawned item specified in parameter `id` (specified when creating the item in the `force_gameid` parameter).
-despawn_all | No | No | Remove all spawned items and items.
+spawn | item | No | Create an item dropped to the ground. The optional parameter `tag` used in **despawn_all** is allowed.
+spawn | build_object | No | Create an object (sign). The optional parameter `tag` used in **despawn_all** is allowed.
+spawn | bonfire | `id` | Create a bonfire. In parameter `id` can be specified with the following values: _normal, fire, santa, blue, purple, sacrifice_. The optional parameter `tag` used in **despawn_all** is allowed.
+despawn | No | `id` | Delete the spawned item specified in parameter `id` (the gameId of the item is specified or the identifier specified when creating the item in the `force_gameId` parameter).
+despawn_all | No | No | Remove all spawned items and items. An optional parameter `tag` containing the keyword used when creating items is allowed. If this parameter was specified, only those items that were created with the specified word will be deleted.
 
 It is allowed to specify additional parameters responsible for the positioning of the spawned items: **`distance`** (distance in units, 1 meter = 25 units), **`angle`** (offset angle), **`pos`** (coordinates on the map as an object `{ x: n, y: n, z: n }`). It is not allowed to specify the **`distance`**/**`angle`** with **`pos`** parameters together.
 
