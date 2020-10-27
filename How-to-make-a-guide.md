@@ -56,8 +56,9 @@ h | Health level of the NPC (boss).
 am | Abnormality was applied by a NPC (boss) to you.
 ae | Abnormality was applied by server to you.
 ab | Abnormality was applied to the NPC (boss).
-ar | Abnormality has been removed from you.
-ad | Abnormality has been removed from the NPC (boss).
+rm | Removed abnormality applied by a NPC (boss) to you.
+re | Removed abnormality applied by server to you.
+rb | Removed abnormality applied to the NPC (boss).
 ns | Spawn events (executed when a boss spawns).   
 nd | Despawn events (triggered after death/wipe of the boss).   
 dm | Dungeon Message events.   
