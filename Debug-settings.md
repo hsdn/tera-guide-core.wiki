@@ -39,4 +39,4 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Display a text message in the chat o
 
 ### GUI preview
 
-![](https://i.imgur.com/zrMlDJp.png)
+![](https://i.imgur.com/9Sidfgh.png)
