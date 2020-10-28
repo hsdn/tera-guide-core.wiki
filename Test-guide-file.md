@@ -4,7 +4,7 @@
 //
 // COMPLEX GUIDE FUNCTIONALITY TESTS
 
-// Version: 1.6
+// Version: 1.7
 
 // Commands usage example:
 //
@@ -31,8 +31,6 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 	// Func test event
 	function func_event(arg, ent, event) {
-		console.log(handlers, guide, lang);
-
 		if (typeof arg === "string")
 			handlers.text({ sub_type: "message", message: `Call with arg: ${arg}`, message_RU: `Вызов с аргументом: ${arg}` });
 		else
@@ -180,6 +178,15 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		"spawn_func": [
 			{ type: "func", func: spawn_event }
 		],
+
+		// Spawn items with tag
+		"spawn_tag": [
+			{ type: "spawn", func: "circle", tag: "test", args: [true, 553, 0, 0, null, 250, 0, 10000] },
+			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, null, 150, 0, 10000] }
+		],
+
+		// Despawn tagged items
+		"despawn_tag": [{ type: "despawn_all", tag: "test" }],
 
 
 		/** TEST MARKER EVENTS **/
