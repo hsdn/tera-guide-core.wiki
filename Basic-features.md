@@ -50,7 +50,7 @@ Toolbox(/8) | Command description
 ## Module GUI
 
 * When you enter the **guide gui** command, the module GUI is displayed, allowing you to change basic settings.   
-  ![](https://i.imgur.com/7zAeYhi.png)
+  ![](https://i.imgur.com/dXC9Djl.png)
 
 ## Configuration file format
 
