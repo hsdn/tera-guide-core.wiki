@@ -114,7 +114,7 @@ duration | Number | The lifetime of the item (before its despawn).
 ] }
 ```
 
-### `semicircle` &ndash; Spawn a Semicircle
+### `semicircle` &ndash; Spawn a semicircle
 Function arguments: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Argument | Value | Usage
 --- | --- | --- 
