@@ -45,7 +45,7 @@ The key is a string, separated by "-" characters, in the format: `Prefix-hunting
 * Prefix &ndash; Indicates the type of the triggered event.
 * huntingZoneId &ndash; Zone identifier (dungeon or location ID).
 * templateId &ndash; Identifier of NPC/boss/mob.
-* Information &ndash; Boss HP%, skill ID, skill animation stage, etc.).
+* Information &ndash; Boss HP%, skill ID, skill animation stage, etc.
 
 #### Key prefixes
 
