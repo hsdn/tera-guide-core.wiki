@@ -31,6 +31,8 @@ const DefaultSettings = {
 		"h": false,
 		"ns": false,
 		"nd": false,
+		"rb": false,
+		"re": false,
 		"dm": false,
 		"qb": false
 	}
@@ -65,4 +67,4 @@ module.exports = function MigrateSettings(from_ver, to_ver, settings) {
 	}
 };
 ```
-Version: 2.01
+Version: 2.03
