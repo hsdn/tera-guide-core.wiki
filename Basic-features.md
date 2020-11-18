@@ -85,6 +85,8 @@ Toolbox(/8) | Command description
             "h": false,
             "ns": false,
             "nd": false,
+            "rb": false,
+            "re": false,
             "dm": false,
             "qb": false
         },
