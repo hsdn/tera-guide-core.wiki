@@ -60,6 +60,8 @@ ar | Removed abnormality applied to you.
 ad | Removed abnormality applied to the NPC (boss).
 ns | Spawn events (executed when a boss spawns).   
 nd | Despawn events (triggered after death/wipe of the boss).   
+rb | Begin of the NPC (boss) rage.   
+re | End of the NPC (boss) rage.   
 dm | Dungeon Message events.   
 qb | Quest Balloon events.
 
