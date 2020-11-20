@@ -65,7 +65,7 @@ re | End of the NPC (boss) rage.
 dm | Dungeon Message events.   
 qb | Quest Balloon events.
 
-For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or more). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
+For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or above). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
 
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
 
