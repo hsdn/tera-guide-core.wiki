@@ -59,7 +59,7 @@ module.exports = function MigrateSettings(from_ver, to_ver, settings) {
 
 			default:
 				for (const option in oldsettings) {
-					if (settings[option]) settings[option] = oldsettings[option];
+					if (settings[option] !== undefined) settings[option] = oldsettings[option];
 				}
 		}
 
@@ -67,4 +67,4 @@ module.exports = function MigrateSettings(from_ver, to_ver, settings) {
 	}
 };
 ```
-Version: 2.03
+Version: 2.04
