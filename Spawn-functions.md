@@ -164,8 +164,8 @@ id | Name
 ## Highlight marker items
 id | Name | Lighting | Constant (spawn)
 -- | -- | -- | --
-89542 | Annihilation Disc | Blue pillar of light | `HIGHLIGHT_ITEM_BLUE`
-89543 | Annihilation Disc | Purple pillar of light | `HIGHLIGHT_ITEM_PURPLE`
+110684 | Tier 21 Superior Twin Swords | Blue pillar of light | `HIGHLIGHT_ITEM_BLUE`
+89141 | Ishara's Halidom II | Purple pillar of light | `HIGHLIGHT_ITEM_PURPLE`
 206960 | Zenobia's Breeze Crate | Red pillar of light | `HIGHLIGHT_ITEM_RED`
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name) | `HIGHLIGHT_ITEM`
 88704 | Velika Banquet Coin | High pillar of light | `MARKER_ITEM`
