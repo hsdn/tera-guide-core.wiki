@@ -170,4 +170,6 @@ id | Name | Lighting | Constant (spawn)
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name) | `HIGHLIGHT_ITEM`
 88704 | Velika Banquet Coin | High pillar of light | `MARKER_ITEM`
 
-![](http://dev.hsdn.org/git/items_markers4.png?01)
+110684  | 89141 | 206960 | 110684 | 88704 
+-- | -- | -- | -- | --
+![](https://i.imgur.com/zIMi8ra.png) | ![](https://i.imgur.com/zGOKreN.png) | ![](https://i.imgur.com/GCk0d6s.png) | ![](https://i.imgur.com/ulp5yWY.png) | ![](https://i.imgur.com/ldTwErU.png)
