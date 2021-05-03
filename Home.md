@@ -20,11 +20,11 @@ Before starting to create your own guide, please read the information provided i
 
 ### Resources
 
-* Repository of raw templates for TERA-Guide.   
+* Repository of raw templates for tera-guide.   
   https://github.com/hsdn/tera-guide-templates
 
-* Script for generating a TERA-Guide templates based on TERA DataCenter files.   
+* Script for generating a tera-guide templates based on TERA DataCenter files.   
   https://github.com/hsdn/tera-guide-generator
 
-* TERA DataCenter files extractor.   
+* Tera DataCenter files extractor.   
   https://github.com/hsdn/tera-datacenter-extractor
