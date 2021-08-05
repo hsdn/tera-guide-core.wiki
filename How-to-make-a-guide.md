@@ -53,7 +53,8 @@ The key is a string, separated by "-" characters, in the format: `Prefix-hunting
 
 Prefix | Description
 --- | ---
-s | Skill processing of the NPC (boss).
+s | Start of the NPC (boss) skill animation.
+e | End of the NPC (boss) skill animation.
 h | Health level of the NPC (boss).
 am | Abnormality was applied by a NPC (boss) to you.
 ae | Abnormality was applied by server to you.
