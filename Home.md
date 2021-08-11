@@ -28,3 +28,12 @@ Before starting to create your own guide, please read the information provided i
 
 * Tera DataCenter files extractor.   
   https://github.com/hsdn/tera-datacenter-extractor
+
+* Dungeons list (database).
+  https://teralore.com/en/instances/
+
+* Names of dungeons.
+  https://github.com/neowutran/TeraDpsMeterData/tree/master/dungeons
+
+* Abnormality data.
+  https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot
