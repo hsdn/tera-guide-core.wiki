@@ -2,6 +2,7 @@ All functions are described in the `Spawn` class in the file *lib/spawn.js*.
 
 ### `item` &ndash; Spawn item (dropped to the ground)
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
+
 Argument | Value | Usage
 --- | --- | --- 
 item | Number | Item identifier of the spawned item, see https://teralore.com/en/items/.
@@ -9,6 +10,7 @@ angle | Number | Offset angle relative to binding point (e.g. boss).
 distance | Number | Offset distance relative to binding point (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
+
 #### Example usage:
 ```js
 { type: "spawn", func: "item", args: [
@@ -22,6 +24,7 @@ duration | Number | The lifetime of the item (before its despawn).
 
 ### `marker` &ndash; Spawn a marker item (sign)
 Function arguments: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
+
 Argument | Value | Usage
 --- | --- | --- 
 target | true, false | Using **dest** instead of **loc** when defining an binding point.
@@ -31,6 +34,7 @@ delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
 highlight | true, false | Turn on the highlight marker.
 label | [String, String], null | Array of text label.
+
 #### Example usage:
 ```js
 { type: "spawn", func: "marker", args: [
@@ -46,6 +50,7 @@ label | [String, String], null | Array of text label.
 
 ### `point` &ndash; Spawn a point
 Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
+
 Argument | Value | Usage
 --- | --- | --- 
 item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
@@ -53,6 +58,7 @@ angle | Number | Offset angle relative to binding point (e.g. boss).
 distance | Number | Offset distance relative to binding point (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
+
 #### Example usage:
 ```js
 { type: "spawn", func: "point", args: [
@@ -66,6 +72,7 @@ duration | Number | The lifetime of the item (before its despawn).
 
 ### `vector` &ndash; Spawn a vector figure
 Function arguments: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
+
 Argument | Value | Usage
 --- | --- | --- 
 item | Number | Item identifier of the spawned item, see https://teralore.com/en/gatherables/.
@@ -75,6 +82,7 @@ angle | Number | Angle of the vector direction.
 length | Number | The length of the vector in units (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
+
 #### Example usage:
 ```js
 { type: "spawn", func: "vector", args: [
@@ -90,6 +98,7 @@ duration | Number | The lifetime of the item (before its despawn).
 
 ### `circle` &ndash; Spawn a circle figure
 Function arguments: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
+
 Argument | Value | Usage
 --- | --- | --- 
 target | true, false | Using **dest** instead of **loc** when defining an binding point.
@@ -100,6 +109,7 @@ interval | Number | The factor of the multiplicity of items in a circle (less va
 radius | Number | The radius of the circle in units (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
+
 #### Example usage:
 ```js
 { type: "spawn", func: "circle", args: [
@@ -116,6 +126,7 @@ duration | Number | The lifetime of the item (before its despawn).
 
 ### `semicircle` &ndash; Spawn a semicircle
 Function arguments: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
+
 Argument | Value | Usage
 --- | --- | --- 
 degree1 | Number | Degree of the first half of the semicircle (negative values allowed).
@@ -127,6 +138,7 @@ interval | Number | The factor of the multiplicity of items in a semicircle (les
 radius | Number | The radius of the circle in units (1 meter = 25 units).
 delay | Number | Item spawn time delay.
 duration | Number | The lifetime of the item (before its despawn).
+
 #### Example usage:
 ```js
 { type: "spawn", func: "semicircle", args: [
@@ -162,6 +174,7 @@ id | Name
 ![](http://dev.hsdn.org/git/items.png)
 
 ## Highlight marker items
+
 id | Name | Lighting | Constant (spawn)
 -- | -- | -- | --
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light | `HIGHLIGHT_ITEM_BLUE`
