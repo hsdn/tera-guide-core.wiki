@@ -182,6 +182,9 @@ id | Name | Lighting | Constant (spawn)
 206960 | Zenobia's Breeze Crate | Red pillar of light | `HIGHLIGHT_ITEM_RED`
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name) | `HIGHLIGHT_ITEM`
 88704 | Velika Banquet Coin | High pillar of light | `MARKER_ITEM`
+365001 | AWAKE Resonance Stone | Red ray | —
+365004 | Weak AWAKE Resonance Stone | Blue ray | —
+365006 | Transcendence Resonance Stone | Purple ray | —
 
 110684 | 89141 | 206960 | 110684 | 88704
 -- | -- | -- | -- | --
