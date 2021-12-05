@@ -68,19 +68,35 @@ re | End of the NPC (boss) rage.
 dm | Dungeon Message events.   
 qb | Quest Balloon events.
 
-For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or above). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
-
 All hooks associated with the prefix specified in the key will be added automatically when loading the guide.
+
+#### Features of prefix `s` (start of skill animation)
+
+For entries indicating NPC skill processing, the action stage value is always indicated after the last "-" (number 0 or above). For example, to trigger a skill with ID 304 at the zero (0) stage of action, specify: `s-735-1000-304-0`.
 
 Key example:
 ```js
 "s-735-1000-304-0": [...]
 ```
-`s` &ndash; prefix indicating the processing of the boss's skill (the hook S_ACTION_STAGE will be added when loading the guide).   
+`s` &ndash; prefix indicating the processing of the boss's skill.   
 `735` &ndash; dungeon ID (usually the same as guide ID).   
 `1000` &ndash; boss ID (the first boss usually has an ID 1000, the second boss 2000, etc.).   
 `304` &ndash; boss skill ID (format may differ depending on the specified **guide type**, see below).   
 `0` &ndash; stage of animation for the boss skill (many skill animations have several stages, indicated from 0 to n).
+
+#### Features of prefixes `am`, `ae`, `ab` (abnormality applying)
+
+For entries indicating the processing of the applying of an abnormality, it is possible to specify an additional value at the end of the key, indicating the number of applied stacks of this abnormality.
+
+Key example:
+```js
+"ab-735-1000-7351060-1": [...]
+```
+`ab` &ndash; prefix indicating the processing of abnormality applying.   
+`735` &ndash; dungeon ID.   
+`1000` &ndash; boss ID.   
+`7351060` &ndash; abnormality ID (see.: https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot).   
+`1` &ndash; number of applied stacks for the abnormality (number from 1 to n). 
 
 #### Global keys
 
