@@ -95,7 +95,7 @@ Key example:
 `ab` &ndash; prefix indicating the processing of abnormality applying.   
 `735` &ndash; dungeon ID.   
 `1000` &ndash; boss ID.   
-`7351060` &ndash; abnormality ID (see.: https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot).   
+`7351060` &ndash; abnormality ID (see: https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot).   
 `1` &ndash; number of applied stacks for the abnormality (number from 1 to n). 
 
 #### Global keys
