@@ -56,6 +56,8 @@ Example:
 
 **Important!** The mandatory parameter **`message`** is used to specify the text of messages.
 
+It is possible to use special tags that allow to set the color for all or part of the text: `[c=#color_code]...[/c]`.
+
 Simultaneous setting of several message texts in different languages is allowed. For this, the specify keys in the **`message_LANG`** format (where `LANG` is the ISO language code) can be used, for example: `message_RU`.
 
 Type&nbsp;`type` | Subtype&nbsp;`sub_type` | Description
