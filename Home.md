@@ -20,6 +20,9 @@ Before starting to create your own guide, please read the information provided i
 
 ### Resources
 
+* Repository of old guide files.   
+  https://github.com/hsdn/tera-guide-archive
+
 * Repository of raw templates for tera-guide.   
   https://github.com/hsdn/tera-guide-templates
 
