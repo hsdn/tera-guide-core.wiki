@@ -59,8 +59,8 @@ h | Health level of the NPC (boss).
 am | Abnormality was applied by a NPC (boss) to you.
 ae | Abnormality was applied by server to you.
 af | Abnormality was applied by server to party.
-ab | Abnormality was applied to the NPC (boss).
 ap | Abnormality was applied to party by mob (boss).
+ab | Abnormality was applied to the NPC (boss).
 ar | Removed abnormality applied to you.
 at | Removed abnormality applied to party.
 ad | Removed abnormality applied to the NPC (boss).
