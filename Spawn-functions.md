@@ -179,7 +179,7 @@ id | Name | Lighting | Constant (spawn)
 -- | -- | -- | --
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light | `HIGHLIGHT_ITEM_BLUE`
 89141 | Ishara's Halidom II | Purple pillar of light | `HIGHLIGHT_ITEM_PURPLE`
-102064 | - | Red pillar of light | `HIGHLIGHT_ITEM_RED`
+102064 | — | Red pillar of light | `HIGHLIGHT_ITEM_RED`
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name) | `HIGHLIGHT_ITEM`
 88704 | Velika Banquet Coin | High pillar of light | `MARKER_ITEM`
 365001 | AWAKE Resonance Stone | Red ray | —
