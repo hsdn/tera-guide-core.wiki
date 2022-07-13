@@ -179,13 +179,13 @@ id | Name | Lighting | Constant (spawn)
 -- | -- | -- | --
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light | `HIGHLIGHT_ITEM_BLUE`
 89141 | Ishara's Halidom II | Purple pillar of light | `HIGHLIGHT_ITEM_PURPLE`
-206960 | Zenobia's Breeze Crate | Red pillar of light | `HIGHLIGHT_ITEM_RED`
+102064 | - | Red pillar of light | `HIGHLIGHT_ITEM_RED`
 110684 | Tier 21 Superior Twin Swords | Blue pillar of light (without name) | `HIGHLIGHT_ITEM`
 88704 | Velika Banquet Coin | High pillar of light | `MARKER_ITEM`
 365001 | AWAKE Resonance Stone | Red ray | —
 365004 | Weak AWAKE Resonance Stone | Blue ray | —
 365006 | Transcendence Resonance Stone | Purple ray | —
 
-110684 | 89141 | 206960 | 110684 | 88704
+110684 | 89141 | 102064 | 110684 | 88704
 -- | -- | -- | -- | --
 ![](https://i.imgur.com/zIMi8ra.png) | ![](https://i.imgur.com/zGOKreN.png) | ![](https://i.imgur.com/GCk0d6s.png) | ![](https://i.imgur.com/ulp5yWY.png) | ![](https://i.imgur.com/ldTwErU.png)
