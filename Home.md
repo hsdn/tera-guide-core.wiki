@@ -32,7 +32,7 @@ Before starting to create your own guide, please read the information provided i
 * Tera DataCenter files extractor.   
   https://github.com/hsdn/tera-datacenter-extractor
 
-* Boss Skill Tester
+* Boss Skill Tester.   
   https://github.com/hsdn/boss-skill-tester
 
 * Dungeons list (database).   
