@@ -40,3 +40,6 @@ Before starting to create your own guide, please read the information provided i
 
 * Abnormality data.   
   https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot
+
+* Boss Skill Tester
+  https://github.com/hsdn/boss-skill-tester/
