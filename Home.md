@@ -1,10 +1,10 @@
-Before starting to create your own guide, please read the information provided in the sections below.
+🇺🇸 Before starting to create your own guide, please read the information provided in the sections below.
 
-Перед тем как начинать создавать свой гайд, пожалуйста ознакомьтесь с информацией, представленной ниже.
+🇷🇺 Перед тем как начинать создавать свой гайд, пожалуйста ознакомьтесь с информацией, представленной ниже.
 
 For questions and suggestions, ask in our Discord: https://discord.gg/sJzRJhtwWX
 
-### Table of contents
+### 🇺🇸 Table of contents
 
 * [Basic features](/hsdn/tera-guide-core/wiki/Basic-features)
 * [How to make a guide](/hsdn/tera-guide-core/wiki/How-to-make-a-guide)
@@ -12,7 +12,7 @@ For questions and suggestions, ask in our Discord: https://discord.gg/sJzRJhtwWX
 * [Debug settings](/hsdn/tera-guide-core/wiki/Debug-settings)
 * [Spawn functions](/hsdn/tera-guide-core/wiki/Spawn-functions)
 
-### Оглавление
+### 🇷🇺 Оглавление
 
 * [Основные возможности](/hsdn/tera-guide-core/wiki/Основные-возможности)
 * [Как создать гайд](/hsdn/tera-guide-core/wiki/Как-создать-гайд)
