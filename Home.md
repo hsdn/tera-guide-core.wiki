@@ -40,7 +40,7 @@ For questions and suggestions, ask in our Discord: https://discord.gg/sJzRJhtwWX
   https://github.com/hsdn/boss-skill-tester
 
 * Dungeons list (database).   
-  https://teralore.com/en/instances/
+  ~~https://teralore.com/en/instances/~~ (site is down)
 
 * Names of dungeons.   
   https://github.com/neowutran/TeraDpsMeterData/tree/master/dungeons
