@@ -5,7 +5,7 @@ Function arguments: `item`, `angle`, `distance`, `delay`, `duration`
 
 Argument | Value | Usage
 --- | --- | --- 
-item | Number | Item identifier of the spawned item, see https://teralore.com/en/items/.
+item | Number | Item identifier of the spawned item, see https://tera.argonqueen.org/items.
 angle | Number | Offset angle relative to binding point (e.g. boss).
 distance | Number | Offset distance relative to binding point (1 meter = 25 units).
 delay | Number | Item spawn time delay.
