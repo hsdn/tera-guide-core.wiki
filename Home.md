@@ -4,7 +4,7 @@
 
 For questions and suggestions, ask in our Discord: https://discord.gg/sJzRJhtwWX
 
-**tera-guide-core** for classic patch is here: https://github.com/tera-classic-mods/tera-guide-core
+**tera-guide-core** for classic patch (31.04) is here: https://github.com/tera-classic-mods/tera-guide-core
 
 ### 🇺🇸 Table of contents
 
